@@ -1,0 +1,222 @@
+{
+  "scope": "1930-2026男子世界杯23届",
+  "counts": {
+    "teams": 90,
+    "players": 9521,
+    "competitions": 23,
+    "tournament_groups": 137,
+    "matches": 1068,
+    "squads": 12012,
+    "match_team_stats": 1104,
+    "match_events": 10752,
+    "standings": 538
+  },
+  "per_year": {
+    "1930": {
+      "matches": 18,
+      "groups": 4,
+      "statistics_rows": 0,
+      "events": 70,
+      "standings": 13,
+      "utc_times": 18
+    },
+    "1934": {
+      "matches": 17,
+      "groups": 0,
+      "statistics_rows": 0,
+      "events": 70,
+      "standings": 0,
+      "utc_times": 17
+    },
+    "1938": {
+      "matches": 18,
+      "groups": 0,
+      "statistics_rows": 0,
+      "events": 84,
+      "standings": 0,
+      "utc_times": 18
+    },
+    "1950": {
+      "matches": 22,
+      "groups": 5,
+      "statistics_rows": 0,
+      "events": 88,
+      "standings": 17,
+      "utc_times": 22
+    },
+    "1954": {
+      "matches": 26,
+      "groups": 4,
+      "statistics_rows": 0,
+      "events": 140,
+      "standings": 16,
+      "utc_times": 26
+    },
+    "1958": {
+      "matches": 35,
+      "groups": 4,
+      "statistics_rows": 0,
+      "events": 126,
+      "standings": 16,
+      "utc_times": 35
+    },
+    "1962": {
+      "matches": 32,
+      "groups": 4,
+      "statistics_rows": 0,
+      "events": 89,
+      "standings": 16,
+      "utc_times": 32
+    },
+    "1966": {
+      "matches": 32,
+      "groups": 4,
+      "statistics_rows": 0,
+      "events": 89,
+      "standings": 16,
+      "utc_times": 32
+    },
+    "1970": {
+      "matches": 32,
+      "groups": 4,
+      "statistics_rows": 0,
+      "events": 251,
+      "standings": 16,
+      "utc_times": 32
+    },
+    "1974": {
+      "matches": 38,
+      "groups": 6,
+      "statistics_rows": 0,
+      "events": 293,
+      "standings": 24,
+      "utc_times": 38
+    },
+    "1978": {
+      "matches": 38,
+      "groups": 6,
+      "statistics_rows": 0,
+      "events": 265,
+      "standings": 24,
+      "utc_times": 38
+    },
+    "1982": {
+      "matches": 52,
+      "groups": 10,
+      "statistics_rows": 0,
+      "events": 416,
+      "standings": 36,
+      "utc_times": 52
+    },
+    "1986": {
+      "matches": 52,
+      "groups": 6,
+      "statistics_rows": 0,
+      "events": 461,
+      "standings": 24,
+      "utc_times": 52
+    },
+    "1990": {
+      "matches": 52,
+      "groups": 6,
+      "statistics_rows": 0,
+      "events": 480,
+      "standings": 24,
+      "utc_times": 52
+    },
+    "1994": {
+      "matches": 52,
+      "groups": 6,
+      "statistics_rows": 0,
+      "events": 576,
+      "standings": 24,
+      "utc_times": 52
+    },
+    "1998": {
+      "matches": 64,
+      "groups": 8,
+      "statistics_rows": 128,
+      "events": 777,
+      "standings": 32,
+      "utc_times": 64
+    },
+    "2002": {
+      "matches": 64,
+      "groups": 8,
+      "statistics_rows": 128,
+      "events": 783,
+      "standings": 32,
+      "utc_times": 64
+    },
+    "2006": {
+      "matches": 64,
+      "groups": 8,
+      "statistics_rows": 128,
+      "events": 848,
+      "standings": 32,
+      "utc_times": 64
+    },
+    "2010": {
+      "matches": 64,
+      "groups": 8,
+      "statistics_rows": 128,
+      "events": 763,
+      "standings": 32,
+      "utc_times": 64
+    },
+    "2014": {
+      "matches": 64,
+      "groups": 8,
+      "statistics_rows": 128,
+      "events": 735,
+      "standings": 32,
+      "utc_times": 64
+    },
+    "2018": {
+      "matches": 64,
+      "groups": 8,
+      "statistics_rows": 128,
+      "events": 774,
+      "standings": 32,
+      "utc_times": 64
+    },
+    "2022": {
+      "matches": 64,
+      "groups": 8,
+      "statistics_rows": 128,
+      "events": 984,
+      "standings": 32,
+      "utc_times": 64
+    },
+    "2026": {
+      "matches": 104,
+      "groups": 12,
+      "statistics_rows": 208,
+      "events": 1590,
+      "standings": 48,
+      "utc_times": 104
+    }
+  },
+  "unmatched_clocks": [],
+  "unpaired_substitutions": [
+    [
+      "substitution",
+      [
+        "M-1978-34",
+        "T-41",
+        "72",
+        "0"
+      ]
+    ],
+    [
+      "substitution",
+      [
+        "M-1978-34",
+        "T-41",
+        "77",
+        "0"
+      ]
+    ]
+  ],
+  "unmatched_statistics": []
+}

@@ -1,0 +1,138 @@
+id,competition_id,name,stage_number,stage_name
+100,1930,1,1,group stage
+101,1930,2,1,group stage
+102,1930,3,1,group stage
+103,1930,4,1,group stage
+104,1950,1,1,first round
+105,1950,2,1,first round
+106,1950,3,1,first round
+107,1950,4,1,first round
+108,1950,final round · 1,2,final round
+109,1954,1,1,group stage
+110,1954,2,1,group stage
+111,1954,3,1,group stage
+112,1954,4,1,group stage
+113,1958,1,1,group stage
+114,1958,2,1,group stage
+115,1958,3,1,group stage
+116,1958,4,1,group stage
+117,1962,1,1,group stage
+118,1962,2,1,group stage
+119,1962,3,1,group stage
+120,1962,4,1,group stage
+121,1966,1,1,group stage
+122,1966,2,1,group stage
+123,1966,3,1,group stage
+124,1966,4,1,group stage
+125,1970,1,1,group stage
+126,1970,2,1,group stage
+127,1970,3,1,group stage
+128,1970,4,1,group stage
+129,1974,1,1,first group stage
+130,1974,2,1,first group stage
+131,1974,3,1,first group stage
+132,1974,4,1,first group stage
+133,1974,second group stage · A,2,second group stage
+134,1974,second group stage · B,2,second group stage
+135,1978,1,1,first group stage
+136,1978,2,1,first group stage
+137,1978,3,1,first group stage
+138,1978,4,1,first group stage
+139,1978,second group stage · A,2,second group stage
+140,1978,second group stage · B,2,second group stage
+141,1982,1,1,first group stage
+142,1982,2,1,first group stage
+143,1982,3,1,first group stage
+144,1982,4,1,first group stage
+145,1982,5,1,first group stage
+146,1982,6,1,first group stage
+147,1982,second group stage · A,2,second group stage
+148,1982,second group stage · B,2,second group stage
+149,1982,second group stage · C,2,second group stage
+150,1982,second group stage · D,2,second group stage
+151,1986,A,1,group stage
+152,1986,B,1,group stage
+153,1986,C,1,group stage
+154,1986,D,1,group stage
+155,1986,E,1,group stage
+156,1986,F,1,group stage
+157,1990,A,1,group stage
+158,1990,B,1,group stage
+159,1990,C,1,group stage
+160,1990,D,1,group stage
+161,1990,E,1,group stage
+162,1990,F,1,group stage
+163,1994,A,1,group stage
+164,1994,B,1,group stage
+165,1994,C,1,group stage
+166,1994,D,1,group stage
+167,1994,E,1,group stage
+168,1994,F,1,group stage
+169,1998,A,1,group stage
+170,1998,B,1,group stage
+171,1998,C,1,group stage
+172,1998,D,1,group stage
+173,1998,E,1,group stage
+174,1998,F,1,group stage
+175,1998,G,1,group stage
+176,1998,H,1,group stage
+177,2002,A,1,group stage
+178,2002,B,1,group stage
+179,2002,C,1,group stage
+180,2002,D,1,group stage
+181,2002,E,1,group stage
+182,2002,F,1,group stage
+183,2002,G,1,group stage
+184,2002,H,1,group stage
+185,2006,A,1,group stage
+186,2006,B,1,group stage
+187,2006,C,1,group stage
+188,2006,D,1,group stage
+189,2006,E,1,group stage
+190,2006,F,1,group stage
+191,2006,G,1,group stage
+192,2006,H,1,group stage
+193,2010,A,1,group stage
+194,2010,B,1,group stage
+195,2010,C,1,group stage
+196,2010,D,1,group stage
+197,2010,E,1,group stage
+198,2010,F,1,group stage
+199,2010,G,1,group stage
+200,2010,H,1,group stage
+1,1,A,1,group stage
+2,1,B,1,group stage
+203,1,C,1,group stage
+204,1,D,1,group stage
+205,1,E,1,group stage
+206,1,F,1,group stage
+207,1,G,1,group stage
+208,1,H,1,group stage
+209,2018,A,1,group stage
+210,2018,B,1,group stage
+211,2018,C,1,group stage
+212,2018,D,1,group stage
+213,2018,E,1,group stage
+214,2018,F,1,group stage
+215,2018,G,1,group stage
+216,2018,H,1,group stage
+217,2022,A,1,group stage
+218,2022,B,1,group stage
+219,2022,C,1,group stage
+220,2022,D,1,group stage
+221,2022,E,1,group stage
+222,2022,F,1,group stage
+223,2022,G,1,group stage
+224,2022,H,1,group stage
+225,2026,A,1,group stage
+226,2026,B,1,group stage
+227,2026,C,1,group stage
+228,2026,D,1,group stage
+229,2026,E,1,group stage
+230,2026,F,1,group stage
+231,2026,G,1,group stage
+232,2026,H,1,group stage
+233,2026,I,1,group stage
+234,2026,J,1,group stage
+235,2026,K,1,group stage
+236,2026,L,1,group stage

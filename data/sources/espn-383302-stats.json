@@ -1,0 +1,314 @@
+{
+  "event": "383302",
+  "statistics": [
+    {
+      "team": {
+        "id": "203",
+        "uid": "s:600~t:203",
+        "slug": "mex",
+        "location": "Mexico",
+        "name": "Mexico",
+        "abbreviation": "MEX",
+        "displayName": "Mexico",
+        "shortDisplayName": "Mexico",
+        "color": "006847",
+        "alternateColor": "000000",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png"
+      },
+      "statistics": [
+        {
+          "name": "foulsCommitted",
+          "displayValue": "11",
+          "label": "Fouls"
+        },
+        {
+          "name": "yellowCards",
+          "displayValue": "1",
+          "label": "Yellow Cards"
+        },
+        {
+          "name": "redCards",
+          "displayValue": "0",
+          "label": "Red Cards"
+        },
+        {
+          "name": "offsides",
+          "displayValue": "5",
+          "label": "Offsides"
+        },
+        {
+          "name": "wonCorners",
+          "displayValue": "2",
+          "label": "Corner Kicks"
+        },
+        {
+          "name": "saves",
+          "displayValue": "1",
+          "label": "Saves"
+        },
+        {
+          "name": "possessionPct",
+          "displayValue": "58",
+          "label": "Possession"
+        },
+        {
+          "name": "totalShots",
+          "displayValue": "9",
+          "label": "SHOTS"
+        },
+        {
+          "name": "shotsOnTarget",
+          "displayValue": "5",
+          "label": "ON GOAL"
+        },
+        {
+          "name": "shotPct",
+          "displayValue": "0.6",
+          "label": "On Target %"
+        },
+        {
+          "name": "penaltyKickGoals",
+          "displayValue": "0",
+          "label": "Penalty Goals"
+        },
+        {
+          "name": "penaltyKickShots",
+          "displayValue": "0",
+          "label": "Penalty Kicks Taken"
+        },
+        {
+          "name": "accuratePasses",
+          "displayValue": "419",
+          "label": "Accurate Passes"
+        },
+        {
+          "name": "totalPasses",
+          "displayValue": "491",
+          "label": "Passes"
+        },
+        {
+          "name": "passPct",
+          "displayValue": "0.9",
+          "label": "Pass Completion %"
+        },
+        {
+          "name": "accurateCrosses",
+          "displayValue": "5",
+          "label": "Accurate Crosses"
+        },
+        {
+          "name": "totalCrosses",
+          "displayValue": "22",
+          "label": "Crosses"
+        },
+        {
+          "name": "crossPct",
+          "displayValue": "0.2",
+          "label": "Cross %"
+        },
+        {
+          "name": "totalLongBalls",
+          "displayValue": "49",
+          "label": "Long Balls"
+        },
+        {
+          "name": "accurateLongBalls",
+          "displayValue": "36",
+          "label": "Accurate Long Balls"
+        },
+        {
+          "name": "longballPct",
+          "displayValue": "0.7",
+          "label": "Long Balls %"
+        },
+        {
+          "name": "blockedShots",
+          "displayValue": "0",
+          "label": "Blocked Shots"
+        },
+        {
+          "name": "effectiveTackles",
+          "displayValue": "15",
+          "label": "Effective Tackles"
+        },
+        {
+          "name": "totalTackles",
+          "displayValue": "19",
+          "label": "Tackles"
+        },
+        {
+          "name": "tacklePct",
+          "displayValue": "0.8",
+          "label": "Tackle %"
+        },
+        {
+          "name": "effectiveClearance",
+          "displayValue": "25",
+          "label": "Effective Clearances"
+        },
+        {
+          "name": "totalClearance",
+          "displayValue": "25",
+          "label": "Clearances"
+        }
+      ],
+      "displayOrder": 1,
+      "homeAway": "home"
+    },
+    {
+      "team": {
+        "id": "656",
+        "uid": "s:600~t:656",
+        "slug": "crm",
+        "location": "Cameroon",
+        "name": "Cameroon",
+        "abbreviation": "CMR",
+        "displayName": "Cameroon",
+        "shortDisplayName": "Cameroon",
+        "color": "197b63",
+        "alternateColor": "fbd632",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/crm.png"
+      },
+      "statistics": [
+        {
+          "name": "foulsCommitted",
+          "displayValue": "12",
+          "label": "Fouls"
+        },
+        {
+          "name": "yellowCards",
+          "displayValue": "1",
+          "label": "Yellow Cards"
+        },
+        {
+          "name": "redCards",
+          "displayValue": "0",
+          "label": "Red Cards"
+        },
+        {
+          "name": "offsides",
+          "displayValue": "3",
+          "label": "Offsides"
+        },
+        {
+          "name": "wonCorners",
+          "displayValue": "5",
+          "label": "Corner Kicks"
+        },
+        {
+          "name": "saves",
+          "displayValue": "3",
+          "label": "Saves"
+        },
+        {
+          "name": "possessionPct",
+          "displayValue": "42",
+          "label": "Possession"
+        },
+        {
+          "name": "totalShots",
+          "displayValue": "10",
+          "label": "SHOTS"
+        },
+        {
+          "name": "shotsOnTarget",
+          "displayValue": "4",
+          "label": "ON GOAL"
+        },
+        {
+          "name": "shotPct",
+          "displayValue": "0.4",
+          "label": "On Target %"
+        },
+        {
+          "name": "penaltyKickGoals",
+          "displayValue": "0",
+          "label": "Penalty Goals"
+        },
+        {
+          "name": "penaltyKickShots",
+          "displayValue": "0",
+          "label": "Penalty Kicks Taken"
+        },
+        {
+          "name": "accuratePasses",
+          "displayValue": "234",
+          "label": "Accurate Passes"
+        },
+        {
+          "name": "totalPasses",
+          "displayValue": "286",
+          "label": "Passes"
+        },
+        {
+          "name": "passPct",
+          "displayValue": "0.8",
+          "label": "Pass Completion %"
+        },
+        {
+          "name": "accurateCrosses",
+          "displayValue": "6",
+          "label": "Accurate Crosses"
+        },
+        {
+          "name": "totalCrosses",
+          "displayValue": "24",
+          "label": "Crosses"
+        },
+        {
+          "name": "crossPct",
+          "displayValue": "0.3",
+          "label": "Cross %"
+        },
+        {
+          "name": "totalLongBalls",
+          "displayValue": "39",
+          "label": "Long Balls"
+        },
+        {
+          "name": "accurateLongBalls",
+          "displayValue": "20",
+          "label": "Accurate Long Balls"
+        },
+        {
+          "name": "longballPct",
+          "displayValue": "0.5",
+          "label": "Long Balls %"
+        },
+        {
+          "name": "blockedShots",
+          "displayValue": "4",
+          "label": "Blocked Shots"
+        },
+        {
+          "name": "effectiveTackles",
+          "displayValue": "11",
+          "label": "Effective Tackles"
+        },
+        {
+          "name": "totalTackles",
+          "displayValue": "12",
+          "label": "Tackles"
+        },
+        {
+          "name": "tacklePct",
+          "displayValue": "0.9",
+          "label": "Tackle %"
+        },
+        {
+          "name": "effectiveClearance",
+          "displayValue": "18",
+          "label": "Effective Clearances"
+        },
+        {
+          "name": "totalClearance",
+          "displayValue": "18",
+          "label": "Clearances"
+        }
+      ],
+      "displayOrder": 2,
+      "homeAway": "away"
+    }
+  ],
+  "collected_at": "2026-11-28"
+}

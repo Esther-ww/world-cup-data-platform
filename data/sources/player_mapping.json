@@ -1,0 +1,1017 @@
+[
+  {
+    "match_id": 1,
+    "name": "NEYMAR",
+    "player_id": 21,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 1,
+    "name": "NEYMAR",
+    "player_id": 21,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 1,
+    "name": "OSCAR",
+    "player_id": 14,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 1,
+    "name": "NEYMAR",
+    "player_id": 21,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 1,
+    "name": "LUIZ GUSTAVO",
+    "player_id": 16,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 1,
+    "name": "PAULINHO",
+    "player_id": 13,
+    "related": "HERNANES",
+    "related_player_id": 17
+  },
+  {
+    "match_id": 1,
+    "name": "HULK",
+    "player_id": 19,
+    "related": "BERNARD",
+    "related_player_id": 22
+  },
+  {
+    "match_id": 1,
+    "name": "NEYMAR",
+    "player_id": 21,
+    "related": "RAMIRES",
+    "related_player_id": 15
+  },
+  {
+    "match_id": 1,
+    "name": "MARCELO",
+    "player_id": 7,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 1,
+    "name": "Vedran CORLUKA",
+    "player_id": 29,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 1,
+    "name": "Dejan Lovren",
+    "player_id": 30,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 1,
+    "name": "Mateo KOVACIC",
+    "player_id": 41,
+    "related": "Marcelo BROZOVIC",
+    "related_player_id": 38
+  },
+  {
+    "match_id": 1,
+    "name": "Nikica JELAVIC",
+    "player_id": 42,
+    "related": "Ante REBIC",
+    "related_player_id": 43
+  },
+  {
+    "match_id": 2,
+    "name": "Oribe PERALTA",
+    "player_id": 69,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 2,
+    "name": "Hector MORENO",
+    "player_id": 55,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 2,
+    "name": "Andres GUARDADO",
+    "player_id": 57,
+    "related": "Marco FABIAN",
+    "related_player_id": 60
+  },
+  {
+    "match_id": 2,
+    "name": "Oribe PERALTA",
+    "player_id": 69,
+    "related": "Javier HERNANDEZ",
+    "related_player_id": 68
+  },
+  {
+    "match_id": 2,
+    "name": "Hector HERRERA",
+    "player_id": 59,
+    "related": "Carlos SALCIDO",
+    "related_player_id": 51
+  },
+  {
+    "match_id": 2,
+    "name": "Dany NOUNKEU",
+    "player_id": 76,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 2,
+    "name": "Cedric DJEUGOUE",
+    "player_id": 75,
+    "related": "Dany NOUNKEU",
+    "related_player_id": 76
+  },
+  {
+    "match_id": 2,
+    "name": "Alexandre SONG",
+    "player_id": 80,
+    "related": "Pierre Webó",
+    "related_player_id": 91
+  },
+  {
+    "match_id": 3,
+    "name": "RAMIRES",
+    "player_id": 15,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 3,
+    "name": "THIAGO SILVA",
+    "player_id": 5,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 3,
+    "name": "RAMIRES",
+    "player_id": 15,
+    "related": "BERNARD",
+    "related_player_id": 22
+  },
+  {
+    "match_id": 3,
+    "name": "Fred",
+    "player_id": 20,
+    "related": "JO",
+    "related_player_id": 23
+  },
+  {
+    "match_id": 3,
+    "name": "OSCAR",
+    "player_id": 14,
+    "related": "WILLIAN",
+    "related_player_id": 18
+  },
+  {
+    "match_id": 3,
+    "name": "Paul AGUILAR",
+    "player_id": 58,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 3,
+    "name": "Jose VAZQUEZ",
+    "player_id": 64,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 3,
+    "name": "Oribe PERALTA",
+    "player_id": 69,
+    "related": "Javier HERNANDEZ",
+    "related_player_id": 68
+  },
+  {
+    "match_id": 3,
+    "name": "Hector HERRERA",
+    "player_id": 59,
+    "related": "Marco FABIAN",
+    "related_player_id": 60
+  },
+  {
+    "match_id": 3,
+    "name": "Giovani DOS SANTOS",
+    "player_id": 66,
+    "related": "Raul JIMENEZ",
+    "related_player_id": 65
+  },
+  {
+    "match_id": 4,
+    "name": "Alexandre SONG",
+    "player_id": 80,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 4,
+    "name": "Aurelien CHEDJOU",
+    "player_id": 78,
+    "related": "Dany NOUNKEU",
+    "related_player_id": 76
+  },
+  {
+    "match_id": 4,
+    "name": "Vincent ABOUBAKAR",
+    "player_id": 89,
+    "related": "Pierre Webó",
+    "related_player_id": 91
+  },
+  {
+    "match_id": 4,
+    "name": "Ivica OLIC",
+    "player_id": 45,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 4,
+    "name": "Ivan PERISIC",
+    "player_id": 34,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 4,
+    "name": "Mario MANDZUKIC",
+    "player_id": 44,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 4,
+    "name": "Mario MANDZUKIC",
+    "player_id": 44,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 4,
+    "name": "EDUARDO",
+    "player_id": 46,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 4,
+    "name": "Ivica OLIC",
+    "player_id": 45,
+    "related": "EDUARDO",
+    "related_player_id": 46
+  },
+  {
+    "match_id": 4,
+    "name": "SAMMIR",
+    "player_id": 40,
+    "related": "Mateo KOVACIC",
+    "related_player_id": 41
+  },
+  {
+    "match_id": 4,
+    "name": "Ivan PERISIC",
+    "player_id": 34,
+    "related": "Ante REBIC",
+    "related_player_id": 43
+  },
+  {
+    "match_id": 5,
+    "name": "Ivan PERISIC",
+    "player_id": 34,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 5,
+    "name": "Ivan RAKITIC",
+    "player_id": 35,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 5,
+    "name": "Ante REBIC",
+    "player_id": 43,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 5,
+    "name": "Sime VRSALJKO",
+    "player_id": 27,
+    "related": "Mateo KOVACIC",
+    "related_player_id": 41
+  },
+  {
+    "match_id": 5,
+    "name": "Ivica OLIC",
+    "player_id": 45,
+    "related": "Ante REBIC",
+    "related_player_id": 43
+  },
+  {
+    "match_id": 5,
+    "name": "Danijel PRANJIC",
+    "player_id": 28,
+    "related": "Nikica JELAVIC",
+    "related_player_id": 42
+  },
+  {
+    "match_id": 5,
+    "name": "Rafael MARQUEZ",
+    "player_id": 52,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 5,
+    "name": "Andres GUARDADO",
+    "player_id": 57,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 5,
+    "name": "Javier HERNANDEZ",
+    "player_id": 68,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 5,
+    "name": "Rafael MARQUEZ",
+    "player_id": 52,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 5,
+    "name": "Jose VAZQUEZ",
+    "player_id": 64,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 5,
+    "name": "Giovani DOS SANTOS",
+    "player_id": 66,
+    "related": "Javier HERNANDEZ",
+    "related_player_id": 68
+  },
+  {
+    "match_id": 5,
+    "name": "Oribe PERALTA",
+    "player_id": 69,
+    "related": "Carlos PENA",
+    "related_player_id": 63
+  },
+  {
+    "match_id": 5,
+    "name": "Andres GUARDADO",
+    "player_id": 57,
+    "related": "Marco FABIAN",
+    "related_player_id": 60
+  },
+  {
+    "match_id": 6,
+    "name": "Joel MATIP",
+    "player_id": 86,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 6,
+    "name": "Eyong ENOH",
+    "player_id": 84,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 6,
+    "name": "Edgar SALLI",
+    "player_id": 85,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 6,
+    "name": "Stephane MBIA",
+    "player_id": 83,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 6,
+    "name": "Benjamin MOUKANDJO",
+    "player_id": 87,
+    "related": "Edgar SALLI",
+    "related_player_id": 85
+  },
+  {
+    "match_id": 6,
+    "name": "Vincent ABOUBAKAR",
+    "player_id": 89,
+    "related": "Pierre Webó",
+    "related_player_id": 91
+  },
+  {
+    "match_id": 6,
+    "name": "NEYMAR",
+    "player_id": 21,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 6,
+    "name": "NEYMAR",
+    "player_id": 21,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 6,
+    "name": "Fred",
+    "player_id": 20,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 6,
+    "name": "FERNANDINHO",
+    "player_id": 12,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 6,
+    "name": "PAULINHO",
+    "player_id": 13,
+    "related": "FERNANDINHO",
+    "related_player_id": 12
+  },
+  {
+    "match_id": 6,
+    "name": "HULK",
+    "player_id": 19,
+    "related": "RAMIRES",
+    "related_player_id": 15
+  },
+  {
+    "match_id": 6,
+    "name": "NEYMAR",
+    "player_id": 21,
+    "related": "WILLIAN",
+    "related_player_id": 18
+  },
+  {
+    "match_id": 7,
+    "name": "Xabi ALONSO",
+    "player_id": 107,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 7,
+    "name": "Iker CASILLAS",
+    "player_id": 93,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 7,
+    "name": "Xabi ALONSO",
+    "player_id": 107,
+    "related": "PEDRO",
+    "related_player_id": 114
+  },
+  {
+    "match_id": 7,
+    "name": "Diego COSTA",
+    "player_id": 115,
+    "related": "Fernando TORRES",
+    "related_player_id": 113
+  },
+  {
+    "match_id": 7,
+    "name": "David SILVA",
+    "player_id": 111,
+    "related": "Cesc FABREGAS",
+    "related_player_id": 105
+  },
+  {
+    "match_id": 7,
+    "name": "Robin VAN PERSIE",
+    "player_id": 135,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 7,
+    "name": "Arjen ROBBEN",
+    "player_id": 130,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 7,
+    "name": "Stefan de Vrij",
+    "player_id": 120,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 7,
+    "name": "Robin VAN PERSIE",
+    "player_id": 135,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 7,
+    "name": "Arjen ROBBEN",
+    "player_id": 130,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 7,
+    "name": "Jonathan DE GUZMAN",
+    "player_id": 127,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 7,
+    "name": "Stefan de Vrij",
+    "player_id": 120,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 7,
+    "name": "Robin VAN PERSIE",
+    "player_id": 135,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 7,
+    "name": "Jonathan DE GUZMAN",
+    "player_id": 127,
+    "related": "Georginio WIJNALDUM",
+    "related_player_id": 133
+  },
+  {
+    "match_id": 7,
+    "name": "Stefan de Vrij",
+    "player_id": 120,
+    "related": "Joel VELTMAN",
+    "related_player_id": 125
+  },
+  {
+    "match_id": 7,
+    "name": "Robin VAN PERSIE",
+    "player_id": 135,
+    "related": "Jeremain LENS",
+    "related_player_id": 137
+  },
+  {
+    "match_id": 8,
+    "name": "Alexis SANCHEZ",
+    "player_id": 158,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 8,
+    "name": "Jorge VALDIVIA",
+    "player_id": 151,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 8,
+    "name": "Jean BEAUSEJOUR",
+    "player_id": 153,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 8,
+    "name": "Charles ARANGUIZ",
+    "player_id": 156,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 8,
+    "name": "Arturo VIDAL",
+    "player_id": 150,
+    "related": "Felipe GUTIERREZ",
+    "related_player_id": 154
+  },
+  {
+    "match_id": 8,
+    "name": "Jorge VALDIVIA",
+    "player_id": 151,
+    "related": "Jean BEAUSEJOUR",
+    "related_player_id": 153
+  },
+  {
+    "match_id": 8,
+    "name": "Eduardo VARGAS",
+    "player_id": 160,
+    "related": "Mauricio PINILLA",
+    "related_player_id": 159
+  },
+  {
+    "match_id": 8,
+    "name": "Tim CAHILL",
+    "player_id": 182,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 8,
+    "name": "Tim CAHILL",
+    "player_id": 182,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 8,
+    "name": "Mile JEDINAK",
+    "player_id": 176,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 8,
+    "name": "Mark MILLIGAN",
+    "player_id": 171,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 8,
+    "name": "Ivan FRANJIC",
+    "player_id": 165,
+    "related": "Ryan McGOWAN",
+    "related_player_id": 169
+  },
+  {
+    "match_id": 8,
+    "name": "Tommy OAR",
+    "player_id": 173,
+    "related": "Ben HALLORAN",
+    "related_player_id": 172
+  },
+  {
+    "match_id": 8,
+    "name": "Mark BRESCIANO",
+    "player_id": 181,
+    "related": "James TROISI",
+    "related_player_id": 175
+  },
+  {
+    "match_id": 9,
+    "name": "Tim CAHILL",
+    "player_id": 182,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 9,
+    "name": "Mile JEDINAK",
+    "player_id": 176,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 9,
+    "name": "Tim CAHILL",
+    "player_id": 182,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 9,
+    "name": "Mark BRESCIANO",
+    "player_id": 181,
+    "related": "Oliver BOZANIC",
+    "related_player_id": 174
+  },
+  {
+    "match_id": 9,
+    "name": "Tim CAHILL",
+    "player_id": 182,
+    "related": "Ben HALLORAN",
+    "related_player_id": 172
+  },
+  {
+    "match_id": 9,
+    "name": "Tommy OAR",
+    "player_id": 173,
+    "related": "Adam TAGGART",
+    "related_player_id": 184
+  },
+  {
+    "match_id": 9,
+    "name": "Arjen ROBBEN",
+    "player_id": 130,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 9,
+    "name": "Robin VAN PERSIE",
+    "player_id": 135,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 9,
+    "name": "Memphis Depay",
+    "player_id": 134,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 9,
+    "name": "Robin VAN PERSIE",
+    "player_id": 135,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 9,
+    "name": "Bruno MARTINS INDI",
+    "player_id": 121,
+    "related": "Memphis Depay",
+    "related_player_id": 134
+  },
+  {
+    "match_id": 9,
+    "name": "Jonathan DE GUZMAN",
+    "player_id": 127,
+    "related": "Georginio WIJNALDUM",
+    "related_player_id": 133
+  },
+  {
+    "match_id": 9,
+    "name": "Robin VAN PERSIE",
+    "player_id": 135,
+    "related": "Jeremain LENS",
+    "related_player_id": 137
+  },
+  {
+    "match_id": 10,
+    "name": "Xabi ALONSO",
+    "player_id": 107,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 10,
+    "name": "Xabi ALONSO",
+    "player_id": 107,
+    "related": "KOKE",
+    "related_player_id": 109
+  },
+  {
+    "match_id": 10,
+    "name": "Diego COSTA",
+    "player_id": 115,
+    "related": "Fernando TORRES",
+    "related_player_id": 113
+  },
+  {
+    "match_id": 10,
+    "name": "PEDRO",
+    "player_id": 114,
+    "related": "Santi Cazorla",
+    "related_player_id": 110
+  },
+  {
+    "match_id": 10,
+    "name": "Eduardo VARGAS",
+    "player_id": 160,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 10,
+    "name": "Charles ARANGUIZ",
+    "player_id": 156,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 10,
+    "name": "Arturo VIDAL",
+    "player_id": 150,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 10,
+    "name": "Eugenio MENA",
+    "player_id": 142,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 10,
+    "name": "Charles ARANGUIZ",
+    "player_id": 156,
+    "related": "Felipe GUTIERREZ",
+    "related_player_id": 154
+  },
+  {
+    "match_id": 10,
+    "name": "Eduardo VARGAS",
+    "player_id": 160,
+    "related": "Jorge VALDIVIA",
+    "related_player_id": 151
+  },
+  {
+    "match_id": 10,
+    "name": "Arturo VIDAL",
+    "player_id": 150,
+    "related": "Carlos CARMONA",
+    "related_player_id": 149
+  },
+  {
+    "match_id": 11,
+    "name": "Leroy FER",
+    "player_id": 132,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 11,
+    "name": "Memphis Depay",
+    "player_id": 134,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 11,
+    "name": "Daley Blind",
+    "player_id": 122,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 11,
+    "name": "Jeremain LENS",
+    "player_id": 137,
+    "related": "Memphis Depay",
+    "related_player_id": 134
+  },
+  {
+    "match_id": 11,
+    "name": "Wesley SNEIJDER",
+    "player_id": 129,
+    "related": "Leroy FER",
+    "related_player_id": 132
+  },
+  {
+    "match_id": 11,
+    "name": "Dirk KUYT",
+    "player_id": 136,
+    "related": "Terence Kongolo",
+    "related_player_id": 126
+  },
+  {
+    "match_id": 11,
+    "name": "Francisco SILVA",
+    "player_id": 148,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 11,
+    "name": "Felipe GUTIERREZ",
+    "player_id": 154,
+    "related": "Jean BEAUSEJOUR",
+    "related_player_id": 153
+  },
+  {
+    "match_id": 11,
+    "name": "Francisco SILVA",
+    "player_id": 148,
+    "related": "Jorge VALDIVIA",
+    "related_player_id": 151
+  },
+  {
+    "match_id": 11,
+    "name": "Eduardo VARGAS",
+    "player_id": 160,
+    "related": "Mauricio PINILLA",
+    "related_player_id": 159
+  },
+  {
+    "match_id": 12,
+    "name": "Matthew SPIRANOVIC",
+    "player_id": 167,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 12,
+    "name": "Mile JEDINAK",
+    "player_id": 176,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 12,
+    "name": "Adam TAGGART",
+    "player_id": 184,
+    "related": "Ben HALLORAN",
+    "related_player_id": 172
+  },
+  {
+    "match_id": 12,
+    "name": "Tommy OAR",
+    "player_id": 173,
+    "related": "James TROISI",
+    "related_player_id": 175
+  },
+  {
+    "match_id": 12,
+    "name": "Oliver BOZANIC",
+    "player_id": 174,
+    "related": "Mark BRESCIANO",
+    "related_player_id": 181
+  },
+  {
+    "match_id": 12,
+    "name": "David VILLA",
+    "player_id": 112,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 12,
+    "name": "Fernando TORRES",
+    "player_id": 113,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 12,
+    "name": "Juan MATA",
+    "player_id": 106,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 12,
+    "name": "Sergio RAMOS",
+    "player_id": 99,
+    "related": null,
+    "related_player_id": null
+  },
+  {
+    "match_id": 12,
+    "name": "David VILLA",
+    "player_id": 112,
+    "related": "Juan MATA",
+    "related_player_id": 106
+  },
+  {
+    "match_id": 12,
+    "name": "Santi Cazorla",
+    "player_id": 110,
+    "related": "Cesc FABREGAS",
+    "related_player_id": 105
+  },
+  {
+    "match_id": 12,
+    "name": "Xabi ALONSO",
+    "player_id": 107,
+    "related": "David SILVA",
+    "related_player_id": 111
+  }
+]

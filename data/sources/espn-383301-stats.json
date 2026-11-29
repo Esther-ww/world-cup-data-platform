@@ -1,0 +1,314 @@
+{
+  "event": "383301",
+  "statistics": [
+    {
+      "team": {
+        "id": "164",
+        "uid": "s:600~t:164",
+        "slug": "esp",
+        "location": "Spain",
+        "name": "Spain",
+        "abbreviation": "ESP",
+        "displayName": "Spain",
+        "shortDisplayName": "Spain",
+        "color": "c60b1e",
+        "alternateColor": "FFFFFF",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "statistics": [
+        {
+          "name": "foulsCommitted",
+          "displayValue": "5",
+          "label": "Fouls"
+        },
+        {
+          "name": "yellowCards",
+          "displayValue": "1",
+          "label": "Yellow Cards"
+        },
+        {
+          "name": "redCards",
+          "displayValue": "0",
+          "label": "Red Cards"
+        },
+        {
+          "name": "offsides",
+          "displayValue": "5",
+          "label": "Offsides"
+        },
+        {
+          "name": "wonCorners",
+          "displayValue": "4",
+          "label": "Corner Kicks"
+        },
+        {
+          "name": "saves",
+          "displayValue": "5",
+          "label": "Saves"
+        },
+        {
+          "name": "possessionPct",
+          "displayValue": "57",
+          "label": "Possession"
+        },
+        {
+          "name": "totalShots",
+          "displayValue": "9",
+          "label": "SHOTS"
+        },
+        {
+          "name": "shotsOnTarget",
+          "displayValue": "6",
+          "label": "ON GOAL"
+        },
+        {
+          "name": "shotPct",
+          "displayValue": "0.7",
+          "label": "On Target %"
+        },
+        {
+          "name": "penaltyKickGoals",
+          "displayValue": "1",
+          "label": "Penalty Goals"
+        },
+        {
+          "name": "penaltyKickShots",
+          "displayValue": "1",
+          "label": "Penalty Kicks Taken"
+        },
+        {
+          "name": "accuratePasses",
+          "displayValue": "540",
+          "label": "Accurate Passes"
+        },
+        {
+          "name": "totalPasses",
+          "displayValue": "618",
+          "label": "Passes"
+        },
+        {
+          "name": "passPct",
+          "displayValue": "0.9",
+          "label": "Pass Completion %"
+        },
+        {
+          "name": "accurateCrosses",
+          "displayValue": "4",
+          "label": "Accurate Crosses"
+        },
+        {
+          "name": "totalCrosses",
+          "displayValue": "9",
+          "label": "Crosses"
+        },
+        {
+          "name": "crossPct",
+          "displayValue": "0.4",
+          "label": "Cross %"
+        },
+        {
+          "name": "totalLongBalls",
+          "displayValue": "42",
+          "label": "Long Balls"
+        },
+        {
+          "name": "accurateLongBalls",
+          "displayValue": "26",
+          "label": "Accurate Long Balls"
+        },
+        {
+          "name": "longballPct",
+          "displayValue": "0.6",
+          "label": "Long Balls %"
+        },
+        {
+          "name": "blockedShots",
+          "displayValue": "2",
+          "label": "Blocked Shots"
+        },
+        {
+          "name": "effectiveTackles",
+          "displayValue": "18",
+          "label": "Effective Tackles"
+        },
+        {
+          "name": "totalTackles",
+          "displayValue": "22",
+          "label": "Tackles"
+        },
+        {
+          "name": "tacklePct",
+          "displayValue": "0.8",
+          "label": "Tackle %"
+        },
+        {
+          "name": "effectiveClearance",
+          "displayValue": "8",
+          "label": "Effective Clearances"
+        },
+        {
+          "name": "totalClearance",
+          "displayValue": "8",
+          "label": "Clearances"
+        }
+      ],
+      "displayOrder": 1,
+      "homeAway": "home"
+    },
+    {
+      "team": {
+        "id": "449",
+        "uid": "s:600~t:449",
+        "slug": "ned",
+        "location": "Netherlands",
+        "name": "Netherlands",
+        "abbreviation": "NED",
+        "displayName": "Netherlands",
+        "shortDisplayName": "Netherlands",
+        "color": "fb5d00",
+        "alternateColor": "fb5d00",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png"
+      },
+      "statistics": [
+        {
+          "name": "foulsCommitted",
+          "displayValue": "18",
+          "label": "Fouls"
+        },
+        {
+          "name": "yellowCards",
+          "displayValue": "3",
+          "label": "Yellow Cards"
+        },
+        {
+          "name": "redCards",
+          "displayValue": "0",
+          "label": "Red Cards"
+        },
+        {
+          "name": "offsides",
+          "displayValue": "5",
+          "label": "Offsides"
+        },
+        {
+          "name": "wonCorners",
+          "displayValue": "1",
+          "label": "Corner Kicks"
+        },
+        {
+          "name": "saves",
+          "displayValue": "3",
+          "label": "Saves"
+        },
+        {
+          "name": "possessionPct",
+          "displayValue": "43",
+          "label": "Possession"
+        },
+        {
+          "name": "totalShots",
+          "displayValue": "13",
+          "label": "SHOTS"
+        },
+        {
+          "name": "shotsOnTarget",
+          "displayValue": "11",
+          "label": "ON GOAL"
+        },
+        {
+          "name": "shotPct",
+          "displayValue": "0.8",
+          "label": "On Target %"
+        },
+        {
+          "name": "penaltyKickGoals",
+          "displayValue": "0",
+          "label": "Penalty Goals"
+        },
+        {
+          "name": "penaltyKickShots",
+          "displayValue": "0",
+          "label": "Penalty Kicks Taken"
+        },
+        {
+          "name": "accuratePasses",
+          "displayValue": "276",
+          "label": "Accurate Passes"
+        },
+        {
+          "name": "totalPasses",
+          "displayValue": "339",
+          "label": "Passes"
+        },
+        {
+          "name": "passPct",
+          "displayValue": "0.8",
+          "label": "Pass Completion %"
+        },
+        {
+          "name": "accurateCrosses",
+          "displayValue": "3",
+          "label": "Accurate Crosses"
+        },
+        {
+          "name": "totalCrosses",
+          "displayValue": "7",
+          "label": "Crosses"
+        },
+        {
+          "name": "crossPct",
+          "displayValue": "0.4",
+          "label": "Cross %"
+        },
+        {
+          "name": "totalLongBalls",
+          "displayValue": "60",
+          "label": "Long Balls"
+        },
+        {
+          "name": "accurateLongBalls",
+          "displayValue": "39",
+          "label": "Accurate Long Balls"
+        },
+        {
+          "name": "longballPct",
+          "displayValue": "0.7",
+          "label": "Long Balls %"
+        },
+        {
+          "name": "blockedShots",
+          "displayValue": "1",
+          "label": "Blocked Shots"
+        },
+        {
+          "name": "effectiveTackles",
+          "displayValue": "21",
+          "label": "Effective Tackles"
+        },
+        {
+          "name": "totalTackles",
+          "displayValue": "27",
+          "label": "Tackles"
+        },
+        {
+          "name": "tacklePct",
+          "displayValue": "0.8",
+          "label": "Tackle %"
+        },
+        {
+          "name": "effectiveClearance",
+          "displayValue": "14",
+          "label": "Effective Clearances"
+        },
+        {
+          "name": "totalClearance",
+          "displayValue": "14",
+          "label": "Clearances"
+        }
+      ],
+      "displayOrder": 2,
+      "homeAway": "away"
+    }
+  ],
+  "collected_at": "2026-11-28"
+}

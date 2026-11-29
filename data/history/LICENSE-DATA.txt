@@ -1,0 +1,15 @@
+数据署名及许可
+
+1930—2022：The Fjelstul World Cup Database，Joshua C. Fjelstul, Ph.D.
+https://github.com/jfjelstul/worldcup
+原始CSV与由其派生的规范化数据按CC-BY-SA 4.0发布，保留署名、许可和修改说明。
+https://creativecommons.org/licenses/by-sa/4.0/
+修改：筛选男子世界杯；映射到课程18表；保留原2014主键；时区转换；事件配对；未知值NULL。
+
+openfootball/worldcup.json：CC0 1.0。用于历届UTC偏移与2026赛程、事件。
+https://github.com/openfootball/worldcup.json
+https://creativecommons.org/publicdomain/zero/1.0/
+
+ESPN：历史统计与2026积分榜事实快照，保留来源URL及采集日期；ESPN内容未重新声明为CC0。快照仅保留本项目使用的统计字段、团队及比赛标识，不含新闻、图片或视频。
+
+本说明针对数据，不更改A/C原有源码的作者归属。

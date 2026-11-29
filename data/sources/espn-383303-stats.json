@@ -1,0 +1,314 @@
+{
+  "event": "383303",
+  "statistics": [
+    {
+      "team": {
+        "id": "205",
+        "uid": "s:600~t:205",
+        "slug": "bra",
+        "location": "Brazil",
+        "name": "Brazil",
+        "abbreviation": "BRA",
+        "displayName": "Brazil",
+        "shortDisplayName": "Brazil",
+        "color": "fee000",
+        "alternateColor": "193375",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png"
+      },
+      "statistics": [
+        {
+          "name": "foulsCommitted",
+          "displayValue": "5",
+          "label": "Fouls"
+        },
+        {
+          "name": "yellowCards",
+          "displayValue": "2",
+          "label": "Yellow Cards"
+        },
+        {
+          "name": "redCards",
+          "displayValue": "0",
+          "label": "Red Cards"
+        },
+        {
+          "name": "offsides",
+          "displayValue": "1",
+          "label": "Offsides"
+        },
+        {
+          "name": "wonCorners",
+          "displayValue": "7",
+          "label": "Corner Kicks"
+        },
+        {
+          "name": "saves",
+          "displayValue": "3",
+          "label": "Saves"
+        },
+        {
+          "name": "possessionPct",
+          "displayValue": "58",
+          "label": "Possession"
+        },
+        {
+          "name": "totalShots",
+          "displayValue": "14",
+          "label": "SHOTS"
+        },
+        {
+          "name": "shotsOnTarget",
+          "displayValue": "9",
+          "label": "ON GOAL"
+        },
+        {
+          "name": "shotPct",
+          "displayValue": "0.6",
+          "label": "On Target %"
+        },
+        {
+          "name": "penaltyKickGoals",
+          "displayValue": "1",
+          "label": "Penalty Goals"
+        },
+        {
+          "name": "penaltyKickShots",
+          "displayValue": "1",
+          "label": "Penalty Kicks Taken"
+        },
+        {
+          "name": "accuratePasses",
+          "displayValue": "385",
+          "label": "Accurate Passes"
+        },
+        {
+          "name": "totalPasses",
+          "displayValue": "452",
+          "label": "Passes"
+        },
+        {
+          "name": "passPct",
+          "displayValue": "0.9",
+          "label": "Pass Completion %"
+        },
+        {
+          "name": "accurateCrosses",
+          "displayValue": "5",
+          "label": "Accurate Crosses"
+        },
+        {
+          "name": "totalCrosses",
+          "displayValue": "25",
+          "label": "Crosses"
+        },
+        {
+          "name": "crossPct",
+          "displayValue": "0.2",
+          "label": "Cross %"
+        },
+        {
+          "name": "totalLongBalls",
+          "displayValue": "48",
+          "label": "Long Balls"
+        },
+        {
+          "name": "accurateLongBalls",
+          "displayValue": "29",
+          "label": "Accurate Long Balls"
+        },
+        {
+          "name": "longballPct",
+          "displayValue": "0.6",
+          "label": "Long Balls %"
+        },
+        {
+          "name": "blockedShots",
+          "displayValue": "4",
+          "label": "Blocked Shots"
+        },
+        {
+          "name": "effectiveTackles",
+          "displayValue": "15",
+          "label": "Effective Tackles"
+        },
+        {
+          "name": "totalTackles",
+          "displayValue": "16",
+          "label": "Tackles"
+        },
+        {
+          "name": "tacklePct",
+          "displayValue": "0.9",
+          "label": "Tackle %"
+        },
+        {
+          "name": "effectiveClearance",
+          "displayValue": "25",
+          "label": "Effective Clearances"
+        },
+        {
+          "name": "totalClearance",
+          "displayValue": "25",
+          "label": "Clearances"
+        }
+      ],
+      "displayOrder": 1,
+      "homeAway": "home"
+    },
+    {
+      "team": {
+        "id": "477",
+        "uid": "s:600~t:477",
+        "slug": "cro",
+        "location": "Croatia",
+        "name": "Croatia",
+        "abbreviation": "CRO",
+        "displayName": "Croatia",
+        "shortDisplayName": "Croatia",
+        "color": "ff0000",
+        "alternateColor": "0c2fff",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png"
+      },
+      "statistics": [
+        {
+          "name": "foulsCommitted",
+          "displayValue": "21",
+          "label": "Fouls"
+        },
+        {
+          "name": "yellowCards",
+          "displayValue": "2",
+          "label": "Yellow Cards"
+        },
+        {
+          "name": "redCards",
+          "displayValue": "0",
+          "label": "Red Cards"
+        },
+        {
+          "name": "offsides",
+          "displayValue": "0",
+          "label": "Offsides"
+        },
+        {
+          "name": "wonCorners",
+          "displayValue": "3",
+          "label": "Corner Kicks"
+        },
+        {
+          "name": "saves",
+          "displayValue": "3",
+          "label": "Saves"
+        },
+        {
+          "name": "possessionPct",
+          "displayValue": "42",
+          "label": "Possession"
+        },
+        {
+          "name": "totalShots",
+          "displayValue": "10",
+          "label": "SHOTS"
+        },
+        {
+          "name": "shotsOnTarget",
+          "displayValue": "4",
+          "label": "ON GOAL"
+        },
+        {
+          "name": "shotPct",
+          "displayValue": "0.4",
+          "label": "On Target %"
+        },
+        {
+          "name": "penaltyKickGoals",
+          "displayValue": "0",
+          "label": "Penalty Goals"
+        },
+        {
+          "name": "penaltyKickShots",
+          "displayValue": "0",
+          "label": "Penalty Kicks Taken"
+        },
+        {
+          "name": "accuratePasses",
+          "displayValue": "220",
+          "label": "Accurate Passes"
+        },
+        {
+          "name": "totalPasses",
+          "displayValue": "281",
+          "label": "Passes"
+        },
+        {
+          "name": "passPct",
+          "displayValue": "0.8",
+          "label": "Pass Completion %"
+        },
+        {
+          "name": "accurateCrosses",
+          "displayValue": "5",
+          "label": "Accurate Crosses"
+        },
+        {
+          "name": "totalCrosses",
+          "displayValue": "20",
+          "label": "Crosses"
+        },
+        {
+          "name": "crossPct",
+          "displayValue": "0.3",
+          "label": "Cross %"
+        },
+        {
+          "name": "totalLongBalls",
+          "displayValue": "44",
+          "label": "Long Balls"
+        },
+        {
+          "name": "accurateLongBalls",
+          "displayValue": "26",
+          "label": "Accurate Long Balls"
+        },
+        {
+          "name": "longballPct",
+          "displayValue": "0.6",
+          "label": "Long Balls %"
+        },
+        {
+          "name": "blockedShots",
+          "displayValue": "1",
+          "label": "Blocked Shots"
+        },
+        {
+          "name": "effectiveTackles",
+          "displayValue": "18",
+          "label": "Effective Tackles"
+        },
+        {
+          "name": "totalTackles",
+          "displayValue": "21",
+          "label": "Tackles"
+        },
+        {
+          "name": "tacklePct",
+          "displayValue": "0.9",
+          "label": "Tackle %"
+        },
+        {
+          "name": "effectiveClearance",
+          "displayValue": "37",
+          "label": "Effective Clearances"
+        },
+        {
+          "name": "totalClearance",
+          "displayValue": "37",
+          "label": "Clearances"
+        }
+      ],
+      "displayOrder": 2,
+      "homeAway": "away"
+    }
+  ],
+  "collected_at": "2026-11-28"
+}

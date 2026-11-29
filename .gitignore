@@ -1,8 +1,5 @@
-/var/*.sqlite*
-.env
+/var/
+/.env
+/config.local.php
 *.log
-
-*.sqlite*
-.env.*
-!.env.example
 __pycache__/

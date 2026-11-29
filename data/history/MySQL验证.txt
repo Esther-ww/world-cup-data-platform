@@ -1,0 +1,10 @@
+MySQL 8.0.19
+全新空库执行 bin/setup.php mysql 成功。
+tables_count
+18
+events_count
+10752
+stats_count
+1104
+fk_count
+27

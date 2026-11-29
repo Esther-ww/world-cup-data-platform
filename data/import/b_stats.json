@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "match_id": 8,
+    "team_id": 7,
+    "possession": 62,
+    "shots": 11,
+    "shots_on_target": 9,
+    "corners": 3,
+    "fouls": 9,
+    "source_url": "https://www.espn.com/soccer/matchstats/_/gameId/383300"
+  },
+  {
+    "id": 2,
+    "match_id": 8,
+    "team_id": 8,
+    "possession": 38,
+    "shots": 13,
+    "shots_on_target": 6,
+    "corners": 1,
+    "fouls": 18,
+    "source_url": "https://www.espn.com/soccer/matchstats/_/gameId/383300"
+  },
+  {
+    "id": 3,
+    "match_id": 7,
+    "team_id": 5,
+    "possession": 57,
+    "shots": 9,
+    "shots_on_target": 6,
+    "corners": 4,
+    "fouls": 5,
+    "source_url": "https://www.espn.com/soccer/matchstats/_/gameId/383301"
+  },
+  {
+    "id": 4,
+    "match_id": 7,
+    "team_id": 6,
+    "possession": 43,
+    "shots": 13,
+    "shots_on_target": 11,
+    "corners": 1,
+    "fouls": 18,
+    "source_url": "https://www.espn.com/soccer/matchstats/_/gameId/383301"
+  },
+  {
+    "id": 5,
+    "match_id": 2,
+    "team_id": 3,
+    "possession": 58,
+    "shots": 9,
+    "shots_on_target": 5,
+    "corners": 2,
+    "fouls": 11,
+    "source_url": "https://www.espn.com/soccer/matchstats/_/gameId/383302"
+  },
+  {
+    "id": 6,
+    "match_id": 2,
+    "team_id": 4,
+    "possession": 42,
+    "shots": 10,
+    "shots_on_target": 4,
+    "corners": 5,
+    "fouls": 12,
+    "source_url": "https://www.espn.com/soccer/matchstats/_/gameId/383302"
+  },
+  {
+    "id": 7,
+    "match_id": 1,
+    "team_id": 1,
+    "possession": 58,
+    "shots": 14,
+    "shots_on_target": 9,
+    "corners": 7,
+    "fouls": 5,
+    "source_url": "https://www.espn.com/soccer/matchstats/_/gameId/383303"
+  },
+  {
+    "id": 8,
+    "match_id": 1,
+    "team_id": 2,
+    "possession": 42,
+    "shots": 10,
+    "shots_on_target": 4,
+    "corners": 3,
+    "fouls": 21,
+    "source_url": "https://www.espn.com/soccer/matchstats/_/gameId/383303"
+  }
+]

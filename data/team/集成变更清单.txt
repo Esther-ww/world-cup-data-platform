@@ -1,0 +1,11 @@
+基线：用户提供 feature-member-a.zip / feature-member-c.zip
+B新增：src/MatchModel.php、src/MatchController.php、src/bootstrap.php、views/match/schedule.php/detail.php/standings.php/admin.php、public/b-style.css、bin/b_import.php、tests/b_smoke.py。
+汇编：data/install.sql（18表及完整演示种子）、data/seed.sql、data/demo/schema.sql、data/import/比赛统计/事件/积分榜、data/sources原始快照。
+兼容修改：统一public/index.php；A团队首页team改为about、A后台admin改为account_admin；保留C的team详情与admin后台；A/C共用DB_DSN与会话uid；A收藏目录使用真实比赛球队视图；扩展src/files.php白名单。
+主责材料：设计文档、部署文档、B完成与验收。
+保留A/C原文档与展示PPT，其中独立演示运行说明属于历史材料，统一部署以README与B部署文档为准。
+未伪造：Git提交/分支评审记录、成员身份、组长、工作量百分比、人工逐条数据核验。
+
+C导入兼容修复：PlayerModel.php去掉Windows受限令牌环境误报的is_readable预检查，改由既有fopen失败路径验证。C原回归测试按A统一登录提示适配后通过。
+
+历届扩展：23届1068赛程；六表导出及离线来源；年/阶段/UTC/加时/点球字段；按届次筛选及后台分页；C跨届名单年龄与未知值；79项历史测试；MySQL验证；旧SQLite新文件升级与冲突检测。

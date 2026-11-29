@@ -1,0 +1,13 @@
+{
+  "missing_stat_fields": [
+    {
+      "possession": 0,
+      "shots": 0,
+      "shots_on_target": 0,
+      "corners": 0,
+      "fouls": 0
+    }
+  ],
+  "goal_count_mismatches": [],
+  "foreign_keys": []
+}

@@ -1,0 +1,9 @@
+id,group_id,team_id,rank_position,played,won,drawn,lost,goals_for,goals_against,points,source_url
+1,1,1,1,3,2,1,0,7,2,7,https://datencenter.dfb.de/en/competitions/fifa-world-cup/seasons/2014-in-brasil/matchday/group-a
+2,1,3,2,3,2,1,0,4,1,7,https://datencenter.dfb.de/en/competitions/fifa-world-cup/seasons/2014-in-brasil/matchday/group-a
+3,1,2,3,3,1,0,2,6,6,3,https://datencenter.dfb.de/en/competitions/fifa-world-cup/seasons/2014-in-brasil/matchday/group-a
+4,1,4,4,3,0,0,3,1,9,0,https://datencenter.dfb.de/en/competitions/fifa-world-cup/seasons/2014-in-brasil/matchday/group-a
+5,2,6,1,3,3,0,0,10,3,9,https://datencenter.dfb.de/en/competitions/fifa-world-cup/seasons/2014-in-brasil/matchday/group-b
+6,2,7,2,3,2,0,1,5,3,6,https://datencenter.dfb.de/en/competitions/fifa-world-cup/seasons/2014-in-brasil/matchday/group-b
+7,2,5,3,3,1,0,2,4,7,3,https://datencenter.dfb.de/en/competitions/fifa-world-cup/seasons/2014-in-brasil/matchday/group-b
+8,2,8,4,3,0,0,3,3,9,0,https://datencenter.dfb.de/en/competitions/fifa-world-cup/seasons/2014-in-brasil/matchday/group-b

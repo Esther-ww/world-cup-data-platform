@@ -1,0 +1,3542 @@
+[
+  {
+    "file": "sources/1930-full.json",
+    "bytes": 27395,
+    "sha256": "58227bc88cedf47a1d35c94bf94409b73220ecc28908a057103d192ad234eea7",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1934-full.json",
+    "bytes": 25563,
+    "sha256": "77668e8fb587b7bab3bf62e626e15e29128a244b4565d1118a67e293d6762b13",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1938-full.json",
+    "bytes": 27544,
+    "sha256": "13a8385d67036602ab7b51b68d86c4aef2797abbf5231a8835397f5bf5745e64",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1950-full.json",
+    "bytes": 32724,
+    "sha256": "f77ca56b2fd1fee497909d712845012d285290cfca3e7dd9073b6343a8222f1c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1954-full.json",
+    "bytes": 40675,
+    "sha256": "8cd21d0029e05fe974308e96b1f0cf2745c819cadef5403dd40d490678a84abc",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1958-full.json",
+    "bytes": 51777,
+    "sha256": "b65b08b22d8be312f7e764f3ff9c73dfc0fe1344cea957816816bf0139be5c18",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1962-full.json",
+    "bytes": 46506,
+    "sha256": "0d64bc5516648de14db5e2ef2043fe3cbd6a3a72708ee302345635de8f707842",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1966-full.json",
+    "bytes": 48011,
+    "sha256": "966c81ab749cb024d9f9a155de4c7e6b9c1995d2f38d4565498feeca6e850ccf",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1970-full.json",
+    "bytes": 63892,
+    "sha256": "945e65ba126e7a1fecdf604d6449e38af11f72c9ba9637d030a75ed028073595",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1974-full.json",
+    "bytes": 74604,
+    "sha256": "ba70da5d7e98e1443916b06f1f8015decd43e2b4a9acc1b2f3cd22835ab8eae7",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1978-full.json",
+    "bytes": 73962,
+    "sha256": "4b78f8d937230629d8333a56002a015de50e950ea2913ea6641922bcbb53a38f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1982-full.json",
+    "bytes": 104588,
+    "sha256": "097160258a4aa863931d151143913144fda48865757f732b9ab0b37ea814265c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1986-full.json",
+    "bytes": 110187,
+    "sha256": "df90706887450b8f76b32466cab568905e98719771f428a8dc4a3a06196cee58",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1990-full.json",
+    "bytes": 111267,
+    "sha256": "b4d603335f124ff71d2d3bbedbc7f173b2a2c0390e41ed66917f36bc0d880a25",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1994-full.json",
+    "bytes": 118080,
+    "sha256": "10ff3cbbfa4e194d15abe18d9e3717efdc380972a40d5a90a3e1b2d3e90c66af",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/1998-full.json",
+    "bytes": 155341,
+    "sha256": "2fd4b96c10ca65d7f549987f7405a24008e7fbfae60cde685c5a38ada752f064",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/2002-full.json",
+    "bytes": 153915,
+    "sha256": "695b33c2af259a0203e72790d6051c047ee43c30463d7e6d62c0ee52fc431af0",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/2006-full.json",
+    "bytes": 160204,
+    "sha256": "5e638cda6b392c7b906406d6a2fb1bcebc5e8a62accfd512e3e1284d4df56229",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/2010-full.json",
+    "bytes": 154345,
+    "sha256": "ef8217ecd86508db57d44dd0cc4259d192cb3a666484f30274be7efaeedb453f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/2014-full.json",
+    "bytes": 154024,
+    "sha256": "55956ced625eae5461be6087e18dc7bdb7a2e00a4e2dfbe9db6112b7a98273b6",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/2018-full.json",
+    "bytes": 159325,
+    "sha256": "c6a7db0b0e585a1e7560a1e944696f8b268eda83e8d5d31651a5b52ad2ed75c3",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/2022-full.json",
+    "bytes": 183317,
+    "sha256": "b73fb728e6d04f176e986f4bae7642770f36fae59653bde2a8e4087f457bd169",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/2026-full.json",
+    "bytes": 288146,
+    "sha256": "42bf26a5dca941eb77f56572c6f06ca3dc78766f249ef0fb60b4da46e7698fde",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/2026-groups.json",
+    "bytes": 1851,
+    "sha256": "a62450893eda33b13755970c0a5320fa66455a9550752339dadd95a17ec7a749",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/bookings.csv",
+    "bytes": 598373,
+    "sha256": "e1c010ce790fc7729392dc51ceafcb75775b4cc2e3ba39b186efbe6ab19f8969",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn-standings-2026.json",
+    "bytes": 169112,
+    "sha256": "35d92207d453498a8c39eabc973ac865d1b8d3c376e0dc6afbe0911a25d37944",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/goals.csv",
+    "bytes": 734494,
+    "sha256": "4fbe990b7f42bb8af00d1587af09359ecfdb4ee4101bb44fda0eb336fc1e5be3",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/groups.csv",
+    "bytes": 10042,
+    "sha256": "9c5b27464ff20591cde826922c8687df83ed6a653d10999f9238052a1d746ff8",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/group_standings.csv",
+    "bytes": 62500,
+    "sha256": "3de1d95f81ff47e42517c1c19ba780267f872a9ff73e0ddf3600542e5962d68e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/matches.csv",
+    "bytes": 298930,
+    "sha256": "037f718764758e7dda3a2918276f85fa8389af1d50999d2a480c8a6a49408875",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/players.csv",
+    "bytes": 1111882,
+    "sha256": "97d61d04b522c9b6471753e92eb3100978d8159ca8c7a7bfd1b2f1921e92e884",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/README.md",
+    "bytes": 27210,
+    "sha256": "34f5dda74637a07668dfeb9c7273beab17287046d867cd9332d62d0237e1808e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/squads.csv",
+    "bytes": 1331815,
+    "sha256": "dafd483504fe26a63ae211e2539462fbbd86c53d5e079fc0a8cf48e8273659bb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/substitutions.csv",
+    "bytes": 1878063,
+    "sha256": "dd98a991dceaeb966771db3e6f7b28413a76f16be3a1f0c2a99b8c258a3a8e56",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/teams.csv",
+    "bytes": 24772,
+    "sha256": "a2d5ef96fade3bee9ffd22a28cda6378c6b9fb67f8e99514aa58ec0854d26a66",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/team_appearances.csv",
+    "bytes": 557506,
+    "sha256": "10daa069291136fb42e2f93cffbb1f45bfca722f29cf3d24cce4648182b4e013",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/tournaments.csv",
+    "bytes": 3287,
+    "sha256": "906b122d80aae5302486bafa9dfd925378503a2a11de6f5db39d6c4879040ce0",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191918.json",
+    "bytes": 9464,
+    "sha256": "c9595a5a7271fade4259d932e5bfda82060764618c7c6c6be39201a0a9c87335",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191919.json",
+    "bytes": 9411,
+    "sha256": "a3d202b594a4318e6ab84924328eee4faa1d5711ae347277b8c0fa696a42fcea",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191920.json",
+    "bytes": 9438,
+    "sha256": "17f65bfc08059d2a82eca7adc6a855ed01fbce584fcaa5ac9dc676772e922a1c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191921.json",
+    "bytes": 9561,
+    "sha256": "66cbb5ac8dffe71b7f960842bd365242388ec33b434df448bcea62ff3c2cc797",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191922.json",
+    "bytes": 9515,
+    "sha256": "93740ef4843ee91dde267ad1df41d841749cac6f9b38ee60c7936c7981e6275c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191923.json",
+    "bytes": 8063,
+    "sha256": "f7c00e494293e2abf6f8502829019c099d32fa17e9b4fc95542efa30a25489aa",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191924.json",
+    "bytes": 9369,
+    "sha256": "60a4915453fa5373c177492adac38fae282509b4ea7979758c1eaddc5b8953b9",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191925.json",
+    "bytes": 9398,
+    "sha256": "920e9c11aa205a3eac4e7eeadb1ffdcb237b33358d9efd9f0188b573466900cf",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191926.json",
+    "bytes": 9388,
+    "sha256": "a6f0be452d4b4aef1513135d0d7cb75a4c1c7e624610c83b11c624cb9c0c2d7f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191927.json",
+    "bytes": 9483,
+    "sha256": "ccb88f3471ac9c73a422bc335e08be085cdf5b2fff6cd29ba636e2e6c13a1a6a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191928.json",
+    "bytes": 9408,
+    "sha256": "fed5f5cb9e224c30d0ae878ffffa51131161f781c2b1e1f352719fc0d50ed444",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191929.json",
+    "bytes": 9426,
+    "sha256": "387c3ea4ecba94ea8bd9f0f1a549877878ab4813a9c4830976ab14950a9e11f6",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191930.json",
+    "bytes": 9462,
+    "sha256": "5f7e56ea5da378cf6e06b8b33c44eb1a2b803b87541d06085bac0e614a3cce16",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191931.json",
+    "bytes": 9452,
+    "sha256": "bc05854c870f573007ce47ce63eb5f31df61dfce4164bec8ba0e7899df1b3da2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191932.json",
+    "bytes": 9398,
+    "sha256": "47ac8ec0776467a4aec4d8422e0f9f6b708da386f582ca7097860b0cf2ac16d0",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191933.json",
+    "bytes": 9466,
+    "sha256": "8e15cd868024b5d4509decf412abe5e32670f468dea990f9eef3c07ba5dc8488",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191934.json",
+    "bytes": 9412,
+    "sha256": "aac29c17585687965ed1f1f1be37f96a4ce93de33b0cb457d11ed81780efbfae",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191935.json",
+    "bytes": 9462,
+    "sha256": "90a73b1f34fcce6a2e0c587d9467379b64f1d9bebed20be4e54a6615f480812d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191936.json",
+    "bytes": 9573,
+    "sha256": "b01663d8fe96fd8a4442bfd6d5cf930d05786b13b999a17cb48cdcd459e4b60e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191937.json",
+    "bytes": 9429,
+    "sha256": "2864a9116bf83815d970b5703ab3a7f32e55ad376301e3f766d24658e4e9277a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191938.json",
+    "bytes": 8037,
+    "sha256": "ecf21c7e6eddcf194a021a3f3548f40d256388eb5b5d17d84279c30b533af74e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191939.json",
+    "bytes": 9538,
+    "sha256": "479211a3484240af146498da3ea631c1decc3d6d85b7fe246b9ead51797a888e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191940.json",
+    "bytes": 9376,
+    "sha256": "8bc069663a28878ae9a1a093487bc2726511f8fd255bb1643bdc103c43854c7e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191941.json",
+    "bytes": 9398,
+    "sha256": "242b2f3b7f85a9ec00c12e1b70cc8b9e09949118f63c33c9bc3b22caed452408",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191942.json",
+    "bytes": 9458,
+    "sha256": "71fc7bc77971127800b2e3dafc13b9b9fa53bb314f6edf2780268f942da8c6fa",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191943.json",
+    "bytes": 9411,
+    "sha256": "d6ff38d9947ad00abc1d8fc780c054ad54b74a5150fca3905514459a3598252e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191944.json",
+    "bytes": 9435,
+    "sha256": "82f5a0ccf8b5d8972617909cc4d18623e6282b340af80935d2116923010c973b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191945.json",
+    "bytes": 9403,
+    "sha256": "a1e230e34de21961c9a3673d153bf2b0ec2b5126f01e4e3b523c368190d48978",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191946.json",
+    "bytes": 9464,
+    "sha256": "d238d789b568c5b93cb362a2e638b35be3305c07863eac0a762a91148979860f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191947.json",
+    "bytes": 9454,
+    "sha256": "f4a7bd0057e0b71b91f95b457e1e00afe55ae64cbbe540b7ffaad54023caa903",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191948.json",
+    "bytes": 9403,
+    "sha256": "1d4aab26f5676258b188179596d5ffceed1fb48575d590d8626846286bfa408c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191949.json",
+    "bytes": 9464,
+    "sha256": "4ced857f182f7f1ca321c9dfb3f70e9e6801fbe4b31cefa876ea3f02d5ceb3be",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191950.json",
+    "bytes": 9421,
+    "sha256": "b9063002c6467d89489658aea0e2dac1aa1023af302154121664fa65da9c0d6a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191951.json",
+    "bytes": 9450,
+    "sha256": "03e4f966e8682b90d3ad13cbff0f306d75df16cf408105ff0c25ced48c88e23a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191952.json",
+    "bytes": 9416,
+    "sha256": "4f6dd933480101dc739697739eb2a747b515483c278373f814da520ff7e0754f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191953.json",
+    "bytes": 9589,
+    "sha256": "b020e4288b8592d43f1d96b729f42e6f59aca0b2f725ebb82ec37488f7f6bf96",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191954.json",
+    "bytes": 9502,
+    "sha256": "48edec68125949e3d3ec9529f20de487c61560219009f11d3f2882044b9b6b14",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191955.json",
+    "bytes": 8080,
+    "sha256": "02d31ec0b58dab73d1b8b864a64ed52811114eade096fd0ffb45be6451718483",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191956.json",
+    "bytes": 9423,
+    "sha256": "a712f1436ecaaa59bf1ca768c73beb5d7f933782462787099a5218f86bd69c8e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191957.json",
+    "bytes": 9352,
+    "sha256": "2a2583bbbf1bb14319ef61c9369ea9edada900ed872bf52f293b1e7e111f48cd",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191958.json",
+    "bytes": 9399,
+    "sha256": "b5768c608a23c9949d9d743a12e809a5e8cdd4934dfaf27588acb30680684119",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191959.json",
+    "bytes": 9467,
+    "sha256": "899cdad0237694b6fdb2f6cda13d56ffa98d8d234a9d370f898ef4ed75c96d01",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191960.json",
+    "bytes": 9386,
+    "sha256": "5d4a4b85eab34f71795fa3b516274e11dd0b38c77ab53221e5dbedf9e533e837",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191961.json",
+    "bytes": 9452,
+    "sha256": "adc9f5331fbc4eb788003b388cdc06f0b1f73d2d910faa3c6138381240b7581c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191962.json",
+    "bytes": 9386,
+    "sha256": "c3d47784eee91602d41683cc07e6610c7b4aed420ea0879ef457bb8e1ddb728d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191963.json",
+    "bytes": 9529,
+    "sha256": "42861366919d2b38a6e9c34e6dfa6625bf3660056a6545f455339f056233860f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191964.json",
+    "bytes": 9441,
+    "sha256": "ef59021bf9ccd932223af404ca6cf248a2da59ad2c43fed065a4ef619e67732d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191965.json",
+    "bytes": 9423,
+    "sha256": "73b712448fb370e1cec8e19123ee5c16c6cc408eec49de6e080e2ea48ce343f6",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191966.json",
+    "bytes": 9212,
+    "sha256": "a2a289f5a5a92f9be31763673077c33c6f9cd560cbbde73f44e8922480cd351b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191967.json",
+    "bytes": 9239,
+    "sha256": "8dc5ee7840a6752f04e3302111d6a9859d7f27bb7126620d566b5679ba4e96d9",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191968.json",
+    "bytes": 9226,
+    "sha256": "49758674f3070b0079b57e59e1fc5ff70162e2a6783f9a3e31cd3bfe98aef496",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191969.json",
+    "bytes": 9284,
+    "sha256": "a928aaa96a04f2d66f948eb98e6a061ab4c848cfa833b0e3b95c8f969e8e53e9",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191970.json",
+    "bytes": 9226,
+    "sha256": "79e0b8a54fc02603449d9b188b4a886fde1e8bcf1634dc4b94775a159e6eed7b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191971.json",
+    "bytes": 9279,
+    "sha256": "a91d6f8ed0c0425e06031b3e0f1f28f4cc6e1b043639ce06ef45376c0f7ae6d4",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191972.json",
+    "bytes": 9201,
+    "sha256": "0b93646df53dbd607295cbdb0e8fde2267eec8edecf0ae0afaf490d9065186fb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191973.json",
+    "bytes": 9189,
+    "sha256": "9ceb17670855b9ca1cfcb19cf58e0dea0007a03b1850ade407b690aaa1812977",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191974.json",
+    "bytes": 9254,
+    "sha256": "ff2be8cec8851c30966756c442648839fbc1a417ec9bd2e792649be54010f4c5",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191975.json",
+    "bytes": 9199,
+    "sha256": "dce6452b27ad337db5e3e5bfc6b4873737c030a1f9dd33853daa56aa1679a8c2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191976.json",
+    "bytes": 9244,
+    "sha256": "8c49b0692ba18a9dcf39e4d1b0d40594893a87f3a93af0ac63a4386077b742ef",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191977.json",
+    "bytes": 9200,
+    "sha256": "f5a7dff189cfe8353da8f32f636acd29785be5e4f1281a1bce15a893a27075e1",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191978.json",
+    "bytes": 9208,
+    "sha256": "410a4c195c3237793199f69f552bdeb6105c63778332359861d0cebfa667048c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191979.json",
+    "bytes": 9223,
+    "sha256": "52e60c38ad996e6c95938e8d40ddacb00b27c16b5363ee93838b9728c42a2921",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191980.json",
+    "bytes": 9241,
+    "sha256": "6d692ccc5a428ac4cc5d4556dcc30f78ee3602fc7397ede131f6ffc1c311a074",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-191983.json",
+    "bytes": 9186,
+    "sha256": "bc85e42ea79e628df06bd81e735513ee6bfe27461a3590d19ee9b08e04e86f5e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198092.json",
+    "bytes": 9412,
+    "sha256": "19d609131e44a070c92b0e51e6feb074ba472ee59ddab80d4650c2cc6c976613",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198093.json",
+    "bytes": 9409,
+    "sha256": "ecdeb7b24d7365a45f6d375f8e96ec70083d2a862cfb3db08d760ba7ced53f9f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198094.json",
+    "bytes": 9410,
+    "sha256": "a213b8488b49e4cfcd59bab0105bfca29d10e40814dd6f862429c022add79439",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198095.json",
+    "bytes": 9411,
+    "sha256": "431f4c0e4a23d11a7a8d4e09b8de53fe52dd769f14cf1a292d718ce85299612b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198096.json",
+    "bytes": 9436,
+    "sha256": "8ffd115106d108b2beb6dcc4d64b433e3007e72c04586cf5959acc3058d24c26",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198097.json",
+    "bytes": 9384,
+    "sha256": "d84b0b55e2bb4865b2c7f6419618c4a579e1b6d8a0a058ce8cd295c7ad55f2aa",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198098.json",
+    "bytes": 9359,
+    "sha256": "4ca1f79516df1fd46ada26c260830bcd0a2136fd0959f57dbfb1a9e9cee85905",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198099.json",
+    "bytes": 9426,
+    "sha256": "5820055eda4e1180aa61df7daeea71a47a521e897310fc4a6a81885628d97370",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198100.json",
+    "bytes": 9386,
+    "sha256": "2d4210bc31009e797b0ceec80243a90ad9acdef034c6c870801d429bb4af5b6b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198101.json",
+    "bytes": 9398,
+    "sha256": "ec44cceaf25d79d44e423e0d1574c15479c66fdfc86c6952b322019f99c264da",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198102.json",
+    "bytes": 9385,
+    "sha256": "e413e265ebce3ce7ce212a6eedaf6d5ce93aa825a8e9bbde03042060bea8e0f4",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198103.json",
+    "bytes": 9399,
+    "sha256": "d84fac03dc685696b6605e16e760a86740d4b16a6f58522a08ab1d73e7f66cd2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198104.json",
+    "bytes": 9450,
+    "sha256": "a45822fbc079c85f14766c616da7b134790f209f731759e922ace1a9db10fc73",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198105.json",
+    "bytes": 9462,
+    "sha256": "b6f3161e40177f78537dfe8117f4fb8a7472ea90754574d91716b5f931bb6f40",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198106.json",
+    "bytes": 9437,
+    "sha256": "c7bce50baeda38a2b2b335bfe5e7007b8da03e02b08555169f54ae9497265eff",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198107.json",
+    "bytes": 9476,
+    "sha256": "6cd449acee6a3040f77268110582d1ad51e99ba845e48a7cccb9af040d0c3ce4",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198108.json",
+    "bytes": 9397,
+    "sha256": "6141c2d308e0e79cd800b0fb90e9f23592c67d72fdd356ff8ecd29b94507237a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198109.json",
+    "bytes": 9516,
+    "sha256": "06f99100abf4fbe4198695f87e8750b7a9bfb26eb9a6f250b0f91bef8d798a32",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198110.json",
+    "bytes": 9438,
+    "sha256": "216a95e229adeaa81a0e631e8dcfc18c5dfbc63abc18074215e3f1d6fd9fea7e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198111.json",
+    "bytes": 9386,
+    "sha256": "c1f480c66bc10619707195e135261cfcea72119e5e7d93d20b8f6b6cf6fe8aac",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198112.json",
+    "bytes": 9424,
+    "sha256": "cd3066afcddd0e67a36c2b6378f797f66e883d9c5b569947837b1570fb1533d9",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198113.json",
+    "bytes": 9400,
+    "sha256": "6df29b0a3ddd26c2adafdeeac776a39a3502c4b75e1c900676da745156da7fbb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198114.json",
+    "bytes": 9398,
+    "sha256": "d6542bb86f9a53474d31857f00ab9479b218c93452f6ef3bbaefa4d79c86b107",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198115.json",
+    "bytes": 9425,
+    "sha256": "57c40795a2eed5f8c2e03a8a69b0e9d723dc390007b080591bd5ddec408446f6",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198116.json",
+    "bytes": 9452,
+    "sha256": "e8e34c47a2f4945826e73a07113c9cbd7844c537b51d2878c549b12b0c7447cf",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198117.json",
+    "bytes": 9460,
+    "sha256": "1bcd6ae73f0a2a57968e37c0f51bd88158d777d6ac97abbc2ef4de2802ede1e2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198118.json",
+    "bytes": 9514,
+    "sha256": "cf868670845308006850af6f09c95ef05cf5417745c779f1b2220486b9dabe97",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198119.json",
+    "bytes": 9398,
+    "sha256": "ae81485f3ecc85299446ed7ae9d947290f7710c5123f40d4e4de1792c840df96",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198120.json",
+    "bytes": 9466,
+    "sha256": "684bdddc68abe42ddf7148ddc1fb713ba41f26bd739149682cc1aa37f75b3bd7",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198121.json",
+    "bytes": 9447,
+    "sha256": "0cc4b96a21a0572f465abb7e660b646fd0f50a9eed764593f4de9ccd97017494",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198122.json",
+    "bytes": 7899,
+    "sha256": "1115e4786c25797ac74c8547643b6e213bac7fbd6d506d98d4fdd12e9c7b4428",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198123.json",
+    "bytes": 9468,
+    "sha256": "6f946dded2f3ea04dd26c5387935476623d2e1f053915fd6bf9068a13a18cc77",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198124.json",
+    "bytes": 7939,
+    "sha256": "68c20172c0dc7b88a72f75ec9190e12123b1f0f1216e09c338b36d086197f34c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198125.json",
+    "bytes": 9429,
+    "sha256": "f9d7fa767b1bc067fe677fed2a5293f24d2be99cb6a94dc26a941b85fea52528",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198126.json",
+    "bytes": 9371,
+    "sha256": "5d7673495f0df9c04133d85c7ec38b0a364faa77722b5168755c01bfedbc6465",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198127.json",
+    "bytes": 7996,
+    "sha256": "ac7132b7ead584d01ad8093e7e41d31b79e8bd1cec7f8b709167ac508d3b8d8c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198128.json",
+    "bytes": 9424,
+    "sha256": "f9e2ed7ec88f1c94688cbefe0f1e508f39378aff838a73fe8afa893bf1fcbd08",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198129.json",
+    "bytes": 9411,
+    "sha256": "d29ed399e7875737f7667941042cf0026cd29f2ae87d5cdfca5f41090116a58e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198130.json",
+    "bytes": 9425,
+    "sha256": "1fb01e252aa5b642356531617da84bc1be7441e22d74b3618c34a62eb7d19410",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198131.json",
+    "bytes": 9410,
+    "sha256": "5d7ad2af36ae2ed1ad007485fee37fd7dbf200fc065c7757012b5e41afabbf80",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198132.json",
+    "bytes": 9412,
+    "sha256": "cb465b0023ad990d3ed79b709ead0d62294c5544d477311a71c091e744370850",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198133.json",
+    "bytes": 9424,
+    "sha256": "26bb579cc6d8fe68f597710444a44bc7aeb0610e223a302f22a2ea313d9ef8de",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198134.json",
+    "bytes": 9412,
+    "sha256": "28440ebfebc92bfa2ce007045b62dd9aedceccdb5b32f584fa2b571cf6134bd0",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198135.json",
+    "bytes": 9424,
+    "sha256": "cbcd2b0b14cd3e9132e189c5b842d3add7c9351a9b8b6ddef90dcbdd11ce0751",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198136.json",
+    "bytes": 9385,
+    "sha256": "5fe42763e2cd58165954ac0e4e474680f091a5e95117098f67e7eb708b760983",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198137.json",
+    "bytes": 9451,
+    "sha256": "c7402525dc7aaceb4d96c6ef540a3b6e9afb67651f3f8db5de591130758ceca5",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198138.json",
+    "bytes": 9399,
+    "sha256": "433ed7c45fbb4cc94396d109179e979125a2d390b8f23e25e42e695138480a34",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198139.json",
+    "bytes": 9437,
+    "sha256": "bbd1b01fe7a7cf26b5206b982734a94edaad3872258dcf7ec9169db06f1ac704",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198140.json",
+    "bytes": 9173,
+    "sha256": "72e78f221c0dd90f4775e3e9b41e8b87fe31e17f5e4828beed19e7ec724b0261",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198141.json",
+    "bytes": 9173,
+    "sha256": "4adb1960c32120245f4aa89851fca82cd811f0c01ca5f36fed8c050fa4cadaaa",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198142.json",
+    "bytes": 9213,
+    "sha256": "5a781a687afa20184a905892eb4d5eda02a93a32ea5aca196b2e0ad3568b2a36",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198143.json",
+    "bytes": 9213,
+    "sha256": "c4517d630a93fb6383d529778a5e4a651b68d5c7cab87bf8c804a335b0a9ba15",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198144.json",
+    "bytes": 9199,
+    "sha256": "7ead9b20e08a0f1fd3890748dfa04ee7e7b2904f165a8eeaca3e3176c75adb71",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198145.json",
+    "bytes": 7789,
+    "sha256": "4877d92f7582aab3d30d0964a2947a95e13454ed6b5ebeba525905683c23d190",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198146.json",
+    "bytes": 9280,
+    "sha256": "d099aba5972e66b0a60eef8059a468f55ec14c0a0379dea44ee78b522d4a2917",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198147.json",
+    "bytes": 9212,
+    "sha256": "af1680b58b96f6dd16b19e4e485f1241bd8221cb982bf53a44bbd7d430549998",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198148.json",
+    "bytes": 9214,
+    "sha256": "d99aeb9f7e80e427cf25168335949d06df5dad3ff5a5b9642187cd15c5ad2325",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198149.json",
+    "bytes": 9199,
+    "sha256": "50b27f7df6310a1db0c815fa3f0a12e8c70ef5c2091dc628bbd6e577bece22ad",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198150.json",
+    "bytes": 9212,
+    "sha256": "498e22169d0421238023d3282825b38bd120f488342c7e8c68019e9e7f46fffd",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198151.json",
+    "bytes": 9288,
+    "sha256": "5bdb15166f5a7268cffa2de86fbf88e908bcad70f0c6473ab5abcb0436539950",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198152.json",
+    "bytes": 9289,
+    "sha256": "376c84e6661c9970627fc1ef09df8d3462bfabd936889b3a15246cae0d1b788d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198153.json",
+    "bytes": 9199,
+    "sha256": "6cd6d47353f1d75a756e06346c19ba7bf4ceb1421918829a5beaf891694dfedc",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198154.json",
+    "bytes": 9261,
+    "sha256": "8c35903efef44e4d9fc6913b4cc691f8fb5ff0509c54fe7ff2aa6f91ced1d2f0",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-198155.json",
+    "bytes": 9186,
+    "sha256": "c5f736fc58b8369087b8af93dd9b3c2903ee9992488c4a0e26394c37b04533eb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264031.json",
+    "bytes": 9963,
+    "sha256": "120737479400b1ececa36389dae00f9f6bca8da3f122e18375a3b164e5168347",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264032.json",
+    "bytes": 9907,
+    "sha256": "fa8933b12166caf2ac8cef5efecfa5c5c4d81fc74ce3121c1ebbb9aef0fd4b64",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264033.json",
+    "bytes": 9980,
+    "sha256": "7095aa1210a7447424b7821640ce7fcd61895c08f0a70d4f97b06d04df6937b6",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264034.json",
+    "bytes": 9885,
+    "sha256": "c3017fb8b81a2768e0171b74d24648d426706afad64a1d8a09bbbbb990d3eafb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264035.json",
+    "bytes": 9900,
+    "sha256": "63d645c4d174e69e9dffce694100341b3e65e8e7dd6ae5ba2e04b6c8e65ab9e0",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264036.json",
+    "bytes": 10001,
+    "sha256": "7b41c9ca3ec467ee31b4dc1248cc29e8fd1b79ad0ff164acbc09968c4d99043e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264037.json",
+    "bytes": 9947,
+    "sha256": "2bc8ed55eba20ffdfa93cdc0cf0a5469208df1c1acc5f9b1e23ea3121ac86fe1",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264038.json",
+    "bytes": 9963,
+    "sha256": "0308315103583bc17f3e078cd97b83da04ccdee38b07ae957842fd153cbf1822",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264039.json",
+    "bytes": 9996,
+    "sha256": "68df9a61af480afd692c9c75dec18b417bc1ae6760e9b7244a2caeaa67968d52",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264040.json",
+    "bytes": 9902,
+    "sha256": "0c6c150b0555b42a7ca220a6ae77efb80bb393a279239b574bfa70e422ff4229",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264041.json",
+    "bytes": 9969,
+    "sha256": "c87a2c2d52636909e101dfebbd8587c717acbcc09dd7f8a28a4a651035f1004c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264042.json",
+    "bytes": 9926,
+    "sha256": "07d6b8a5603d15fa8154a3dec1b4ddc4140ef4b47f88aedca21772f1061d6df0",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264043.json",
+    "bytes": 9979,
+    "sha256": "0f44988806d9cf2f126912d1200612f93f3603697aeaa48b03c33f413f98f53d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264044.json",
+    "bytes": 9930,
+    "sha256": "eb38b6e7faf2132815aa49d00e78993d1773d0f2fc6473aa7f672e85b6791882",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264045.json",
+    "bytes": 9983,
+    "sha256": "74e407424c392d993b9104cca6eeac47409e659fb891aa8417c518f0c51e5668",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264046.json",
+    "bytes": 9917,
+    "sha256": "723cfde9f35f1abc46b6fb8f13f10efc503b7a4cc6d40702a012647255bec73a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264047.json",
+    "bytes": 9928,
+    "sha256": "2ac7f4bfe17ba60ffaaec9880d103dccd9601b9ef3783901d6c9a9e3ceab042d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264048.json",
+    "bytes": 9974,
+    "sha256": "d2bed85501cb5ed46bffbf98617186f25c0d81055b0c630a1c2f09058adef576",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264049.json",
+    "bytes": 9939,
+    "sha256": "a4a70f59ecdcd830128b27140e504726f3220e1223e712632135b3b7637fb2ab",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264050.json",
+    "bytes": 9908,
+    "sha256": "cdef7f59376143d5413d3b8f79e0205640f1ce359119c155d94e918fad215bd5",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264051.json",
+    "bytes": 9909,
+    "sha256": "5811fd18aa81733ca5e0bb94f35b0c8dd856ba5abb5507a97e69b996b8e0ee22",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264052.json",
+    "bytes": 9925,
+    "sha256": "4c5b0b9d23607164491deb8de7e39a84ecc9f8e155a18610bb26d65fb52f2f51",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264053.json",
+    "bytes": 9899,
+    "sha256": "41fd95ee454226c732b944c9a999a14f4d17b3fd9d63dfe4e7fb5be76bf30c1f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264054.json",
+    "bytes": 9940,
+    "sha256": "a4d087b1dda014f258ebaadd6b4deec7c662ff40b9d6ddd1a4e36b8d57b1e6de",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264055.json",
+    "bytes": 9969,
+    "sha256": "f9a07f1e75f788e5151def4fb487d73169d1160b307db67834e46b0169c7a5d5",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264056.json",
+    "bytes": 9905,
+    "sha256": "e6c56871e6430b50e4ede481d486d50f661aad03875aa2649ce2d42d59585762",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264057.json",
+    "bytes": 9932,
+    "sha256": "5444e8e49ad3aa5adea5da5a45f30a6526bc3e0a256e1c0c964c2dc802fc0ff5",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264058.json",
+    "bytes": 9926,
+    "sha256": "a566a9e2ba7be67ff6b0b3af0694bbf4209ba28c0c51d194a6a3930989aabfcc",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264059.json",
+    "bytes": 9891,
+    "sha256": "fec68598cb5051cd0a50fe6512d5032471b34f9cbdcd37752f2868c014f5fcc6",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264060.json",
+    "bytes": 9974,
+    "sha256": "875635d986263ed191d33feaea823bc3419e44ddd7af768fd49ee41d8580bbf2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264061.json",
+    "bytes": 9907,
+    "sha256": "679a5a210ac733198a52491d9f16f8ca3ae032949231583afaedb69f9d06e741",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264062.json",
+    "bytes": 9995,
+    "sha256": "122f983e92a5193cbc2d91afa68577d73123dc6fc842261af24d00048d392f23",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264063.json",
+    "bytes": 9950,
+    "sha256": "4318882842a1eb2a721fa4e0d43ffd38005e3b2fcfb9556f38204058499fd57c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264064.json",
+    "bytes": 9937,
+    "sha256": "b9a02f21b78b9cb242261e95e99215666ecf25d51457539d9cde4caee998a26c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264065.json",
+    "bytes": 9900,
+    "sha256": "db2aa6a3f1322dcd1577e5bc198695e02aca9fe202f8e4bb2bbe2dd9bbd9bbea",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264066.json",
+    "bytes": 9990,
+    "sha256": "502dd7225465f6fb31419d9017ae01d1e8f430fbc2a845b494a209062adea5ea",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264067.json",
+    "bytes": 9966,
+    "sha256": "4f383aa971cb3754e0b1c26a9ee9ecebc62206c56c3967fe97db0f9f8ee1510c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264068.json",
+    "bytes": 9996,
+    "sha256": "22bfc54eb1048660fc347843f788a78569b97d151368dcd4f97b6747e7a5b227",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264069.json",
+    "bytes": 9962,
+    "sha256": "c9a928b2aa086e438c23f61f232d9f3c9e223acf69b72ddb61eab16c460a0c6f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264070.json",
+    "bytes": 9995,
+    "sha256": "6d088cc4d767b07b2260fd5d05021da2103156615029af32a71aaf2ef2c9485f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264071.json",
+    "bytes": 10045,
+    "sha256": "1e537a6ade93780f7b7c2d79e8db9ff5a4f1f73a970c3d0a56679f9d54ec2583",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264072.json",
+    "bytes": 9913,
+    "sha256": "802aa82f215091e0230fece55df7a70032ee557773e0e055e78a1b6ecb30c584",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264073.json",
+    "bytes": 9938,
+    "sha256": "43b25e26990e7b94164bfa5e6a5fdfa894e1373ae5114748dcb6795a9baf6c9a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264074.json",
+    "bytes": 9896,
+    "sha256": "bca3a50dd47a0b1af2328308e0d01af944323e0ae5ef6d7d89b14ed68ac70021",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264075.json",
+    "bytes": 9897,
+    "sha256": "4d377fd348ce98ad38b5d057add47c8bb2fd43525a6d868f8a2e21035f8e2bb8",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264076.json",
+    "bytes": 9935,
+    "sha256": "1c16b763ef1b016cdc1dc4f1cdca777ff5b033e974097b650d4fe390bb08c5cd",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264077.json",
+    "bytes": 9978,
+    "sha256": "d2075a9a23008d60d10d60075b622e7ca6633458317bea9623fbd4710a40862b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264078.json",
+    "bytes": 9854,
+    "sha256": "070571bec403970092d927c670ce6abd176e927b31ffdd5bd319dabc22ac5b47",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264108.json",
+    "bytes": 9761,
+    "sha256": "3b9092e6d4dac741980fe650c6a0f2fc0f2fde58668303356c1f7b2efde4fc15",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264109.json",
+    "bytes": 9770,
+    "sha256": "5e8a9bff076152891ecd472b106f78fd3b5d1a6882fe685d5c3e1427b1766119",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264110.json",
+    "bytes": 9727,
+    "sha256": "b055d6f2092e838edcf17e6ac10af4c77d945f0d8622cf18f0fdda9776531767",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264111.json",
+    "bytes": 9711,
+    "sha256": "b0e9766c0bc53b40c62ee36da14e28fe26c4b48193e50f684dd89bce4c298235",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264112.json",
+    "bytes": 9677,
+    "sha256": "1e9b9dd987cfd713e02660e5bc2c2acb0dda477cd01f1350acd5617263a1c4b3",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264113.json",
+    "bytes": 9776,
+    "sha256": "b10c737e8b8c1535ced3ae74067f95c0a23a02367d4c258e46239670455cd8fd",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264114.json",
+    "bytes": 9703,
+    "sha256": "cb8da88e3cb9d4386b4f80e1702e8fa3f6967278d3add739df7491a95cfd8844",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264115.json",
+    "bytes": 9744,
+    "sha256": "516531653048a1b8cff8b1f6ac80429bb50507695f84567269a182c63d9e64fb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264116.json",
+    "bytes": 9747,
+    "sha256": "c3ae4e055968faf24b7220938ee6924d7ec17e84d581a8b7a3058f575c46d0fb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264117.json",
+    "bytes": 9750,
+    "sha256": "76c84472c61b1c6d0aa54542a8e2ee3afaabc3023345e98aa1435a17f02a64ff",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264118.json",
+    "bytes": 9899,
+    "sha256": "471fb8dd386dc89ea995158394fb0c03e20ad6cb85e7b8c682c37d3d35ec4389",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264119.json",
+    "bytes": 9742,
+    "sha256": "de58eb6e4d114b07f55f4c1e06baaae6724bd495d2e8652d600223ef571ef83f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264120.json",
+    "bytes": 9764,
+    "sha256": "ed9af6f9650c22d564dd9afe80abf09bcfc486b81ca1856486a8ac0ed1e3ed56",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264121.json",
+    "bytes": 9684,
+    "sha256": "6f4ec26735d6079ea7b28d085adad994fe2e1e54487172e4f0a1165c4d0472e1",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264122.json",
+    "bytes": 9718,
+    "sha256": "b814fbcc904cad9ca372ab0a8e587260fc9ff2f112405fcdf0d131887e1b7d60",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-264123.json",
+    "bytes": 9739,
+    "sha256": "72560125f7012f2e82af1b0ec22ba9e7c3877af1baf3c54e7a7768e613bdf0d8",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383239.json",
+    "bytes": 9855,
+    "sha256": "0d4a3431762bace2a704aafebae4077f681ad3fd6322c749b188daf6ce777e77",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383240.json",
+    "bytes": 9896,
+    "sha256": "7dc88098f9ed2247504723069fcf461ab669e4c8814ccdfc79829c4967988343",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383241.json",
+    "bytes": 9827,
+    "sha256": "ea5bfaea6a4f50d0d2324fe55e55d0aba88cdeeac21aa63a799e96c792ce19c2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383242.json",
+    "bytes": 9705,
+    "sha256": "d7b136250670a9c36e9f621adb02e1c5ef4a2e59edc349ec7082b4f7beff852d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383243.json",
+    "bytes": 9846,
+    "sha256": "420844ba05f21878147664afe617f352409f03101f50774c6ac748cca3cfbeb8",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383244.json",
+    "bytes": 9741,
+    "sha256": "538b910e48688dd0e7dacc3106284c200f85b94a021cef39d26abce35c4190b9",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383245.json",
+    "bytes": 9715,
+    "sha256": "1d5102dd577190ba55392deab9743426018b0ab7306f72f8f4d2ae28c8b4e8d6",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383246.json",
+    "bytes": 9700,
+    "sha256": "58e3a873d0b491c576882bb934e3f5962d4cdfb045928c3ebd3ddeab4f057609",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383247.json",
+    "bytes": 9780,
+    "sha256": "68ae13326c5000b6c6f9da072f0ae0c966692ac9d11f5225a91b5363e28c4890",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383248.json",
+    "bytes": 9801,
+    "sha256": "7447b5005e7cfba811387bda0ee732d6358e58b74ad2fcb16c35adde917ac2ba",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383249.json",
+    "bytes": 9720,
+    "sha256": "9bff744f153a5478b416764a52ce51828eb2caf67d507ad64bc125ff24085645",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383250.json",
+    "bytes": 9711,
+    "sha256": "9ba55cb1b755b0eb25fd06731b001079b0e1e4824ed273ffc26c2f567ae28e38",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383251.json",
+    "bytes": 9786,
+    "sha256": "6d7a0fe0386bd0d38ce36ff025eb6c66e8a22773fb1da290aaafda95135ebd6d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383252.json",
+    "bytes": 9747,
+    "sha256": "c12e9fe1ef77b0b63782c50582bdb1edc09f066a68192c2d0c0c3ed007c1d457",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383253.json",
+    "bytes": 9878,
+    "sha256": "8f014aaca9e322ec274c1ae4c079f30d037696875197cefad8db13802c0737ad",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383254.json",
+    "bytes": 9719,
+    "sha256": "156a527a2ca3fa1250a3e5cb14a110b3c89c73eaed50aeb54d0638da1c9b6a00",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383256.json",
+    "bytes": 9973,
+    "sha256": "a45a3991d2c26b1b32903bbaf2c2f8bc623e0bc73609cb38c5b11465eba37619",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383257.json",
+    "bytes": 9899,
+    "sha256": "e826ac5474b68ac0c94e1a15c15b333c07c44c7dfacc69a750908bf46e6c78ee",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383258.json",
+    "bytes": 9965,
+    "sha256": "597ef403b94813cfc80f899850023edde58b451e252bf5aa8ce9cb439a4aafff",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383259.json",
+    "bytes": 9916,
+    "sha256": "7b5c2de3ca005244409c2708a725aabdca75db7162f39a69023ef3fa3e4241da",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383260.json",
+    "bytes": 9980,
+    "sha256": "8b57231986d29b5c3a59d5a35569f46d16c6a0d538c475ebe1f435edf79aa0d9",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383261.json",
+    "bytes": 9899,
+    "sha256": "90633dccebc9d920d83a79f7e11543d0ef597648d53faa72113c475786d558f1",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383262.json",
+    "bytes": 9943,
+    "sha256": "31fcd3a6265353f6f36fb30bcb17a07a42dd5d7237c5fcc9537fa77b0bd61c27",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383263.json",
+    "bytes": 10000,
+    "sha256": "e4666d912a9836be5470fd955e9b62909d174b81118159d3a46cf36233961b59",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383264.json",
+    "bytes": 9903,
+    "sha256": "86e01f7a017c175d3fa9ef550b6ad5c2b9b5eb3211b6cf287b0b50234c50bf67",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383265.json",
+    "bytes": 9966,
+    "sha256": "8b2d735f6aa54ac1b1cc4fb04168a5bfac5103f905e8edf5c1f713ec0a7de55a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383266.json",
+    "bytes": 9885,
+    "sha256": "fa5c4d029967dfa85f5d22a007cf80c6fee5ead0788fc8cc62c31b0eb0d5ba68",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383267.json",
+    "bytes": 9948,
+    "sha256": "e607f6d0797ab856084f415b2c03ffcc0ec2188e8f36c9d6194d9a3c28836f01",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383268.json",
+    "bytes": 9898,
+    "sha256": "634ab1dd7c2092b9a9de62e5a82fc630b8dfd78ae08f0014f42e971e4b2d8738",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383269.json",
+    "bytes": 9917,
+    "sha256": "23ff9d0afaa165967f7476912fb87aedaaa4556b93f02fae64452a221f242371",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383270.json",
+    "bytes": 9908,
+    "sha256": "ad755400115287c23a40f25ccd1a42c7d485645a269d96a05b71801f240e5d3b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383271.json",
+    "bytes": 9931,
+    "sha256": "a57b71094b20c3d62c5e2ce6962d1953ca11b8a4bbcb3527eac0741868be4dce",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383272.json",
+    "bytes": 9899,
+    "sha256": "226d9bdde66031faf5fca427faa8e5172b0f1e2e21232e9cf839d068e03dab46",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383273.json",
+    "bytes": 9986,
+    "sha256": "5a64ce72f390c935de5ef28290dce80539b9d507ef3fe7d8a6c6f81c9cbc4847",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383274.json",
+    "bytes": 9966,
+    "sha256": "6f5859baaeb0714845ea0ac1b51b99bd17d84edeacc2029f20a5179bb9be0e22",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383275.json",
+    "bytes": 9904,
+    "sha256": "de2e7672002a22eee1805bf26210cf97f37709bc46da363dc540bcb8e96afe9e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383276.json",
+    "bytes": 10044,
+    "sha256": "a4f2e514e78f205250eaca6c0768cead3a24fbd87dd9aed287c80e4c6aef99f6",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383277.json",
+    "bytes": 9897,
+    "sha256": "f1e7e91cc228ba6719daec05fb5090589f870281c3a1c82ff02b0816b59c09d5",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383278.json",
+    "bytes": 9924,
+    "sha256": "a12a0eb839e6dd41040d5b2407e6605dd5aeb5d9295c5f3f44d18ed59c951a9c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383279.json",
+    "bytes": 9955,
+    "sha256": "5e2ca1da345d6f47cab6389bf1c1d7c079e400014152259a22795f530bb6c85c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383280.json",
+    "bytes": 9926,
+    "sha256": "bd7f4318806ee233a9b813c95e33bfc43744bff824a5903eb4a303505e4e814a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383281.json",
+    "bytes": 9875,
+    "sha256": "b7700678f1815b9a3258cb7ba74c34853da6337e8e010f2c1d084fa9f505699d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383282.json",
+    "bytes": 9914,
+    "sha256": "d5372392c70bf1d9823361445a64f805921e1b40e4ede4ae3dd987818c69d258",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383283.json",
+    "bytes": 9995,
+    "sha256": "4a175a58e9b9e90272c6479779036d11682012b96e62495ac836d00224a64fba",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383284.json",
+    "bytes": 9859,
+    "sha256": "9599867f01ac53e54425c1ce1ac9a06b93487027f8bfc64937fa768852800b29",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383285.json",
+    "bytes": 9927,
+    "sha256": "c837f3f37e1dfc2be3f02d85c98f1a1f0e60ba69c45da0a3172d072a25f463de",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383286.json",
+    "bytes": 9989,
+    "sha256": "32d17980cfb1537927d345d275494c1b8d2684d0bfbf774a056d8e1c5b4ffcf5",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383287.json",
+    "bytes": 9957,
+    "sha256": "5c6dc62c7b53c26ae122a5c3a63a3da9688e756c6c21a5551d29f7cc629a7fdc",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383288.json",
+    "bytes": 9888,
+    "sha256": "acc18e30eb09bd765bd5f79434b47d708c9c3b54fa3fd06ad3245ad878bdba9c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383289.json",
+    "bytes": 9913,
+    "sha256": "8ef75090e6ff39f45aad402e989545614713af33d65f6e81f36b6e7efa7f95c7",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383290.json",
+    "bytes": 9956,
+    "sha256": "58cd2c8a61ea7083f480cb1e6db7f09b9d3306c605bef0c88d6dc8b361f166b8",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383291.json",
+    "bytes": 9873,
+    "sha256": "70b6850488b44ac169a3a976a604738e6abb44a3e82e2fa96413a35a8aba2f42",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383292.json",
+    "bytes": 9923,
+    "sha256": "d18baba5aadc70b1b0f8976cd3781125833d88349a18a7718639105caa4438cd",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383293.json",
+    "bytes": 10072,
+    "sha256": "3877a059d2c744402427e24e4a9f74657f8beb7103ea202082cc2c65a8bda028",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383294.json",
+    "bytes": 9910,
+    "sha256": "f14ce212d4de8b3a905eb32bc47e90512202c0992d7ea46d9b3ff60d189743bd",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383295.json",
+    "bytes": 9965,
+    "sha256": "246445b09b71a46da4dbb6543bf05035a4ac758a09559cc5760b2b30a6b3b09d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383296.json",
+    "bytes": 9882,
+    "sha256": "8db9c3857447a1e449a656d7e134e4fd621cad52b1eb8f3401d0342ce565fb1b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383297.json",
+    "bytes": 9954,
+    "sha256": "76d49b3fc3852a5ffd5ae261dda00b10866d65abab9b69e3ba1789d0f3461939",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383298.json",
+    "bytes": 9952,
+    "sha256": "1b4f826118236e6c1aefdc99492322cc73ccf387117a79672fb6ffc261166498",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383299.json",
+    "bytes": 9913,
+    "sha256": "d80621bdd955fc70fec20d2fd45723307c6833d3e17929addb67949701ffbf06",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383300.json",
+    "bytes": 10058,
+    "sha256": "d34cfeef44a56875628eabfcdcd584713770a135450e5566701c9b052d217033",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383301.json",
+    "bytes": 9931,
+    "sha256": "be24bf33425f23022892cbf74e05741bc98589c4ae6578b3dd653da37514a76c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383302.json",
+    "bytes": 9912,
+    "sha256": "9b20bd7aed4c91109fe38e272991113edb466e3b265ce6e2682fb1d43962084f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-383303.json",
+    "bytes": 9897,
+    "sha256": "b6f01cb1880129b98ed3f09d54091cd4c14340836cf50fa5ec40092b74bafdf1",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-46457.json",
+    "bytes": 9407,
+    "sha256": "0a9f8707b1b373703cfa484d997bb7adaeb59ec6ff649a9f98bbf614ad8c496e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48278.json",
+    "bytes": 9460,
+    "sha256": "ddb8ad156b9791263f9b103184e75b9671b273e36d83c2d40bdf85999e1c47ed",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48288.json",
+    "bytes": 9459,
+    "sha256": "5ab20434a4548fff6e8727a0a4e44c4d43ad057bc0f04fb51c14392b38fd1821",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48811.json",
+    "bytes": 9571,
+    "sha256": "f635240f8861840234496ab42e97803cb8859b9da980f7fe94e84744b78ecbea",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48812.json",
+    "bytes": 9415,
+    "sha256": "aaf3da27dd71b28c67867d143740f3df138c453de329a06e9dddaab53e5456e2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48813.json",
+    "bytes": 9446,
+    "sha256": "18f80d0a629a9859f31bf072c727ab992d8c208b2d4468ba73349c0ac2377d97",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48814.json",
+    "bytes": 9494,
+    "sha256": "7d190ceef4529289744021ed6f24a926650995b0b9adcd6f1fd9d9389efc6ab1",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48815.json",
+    "bytes": 9408,
+    "sha256": "1f3dbf65e3b7b4993dd429a220d1c79da3a050b8978272f1f7274ca87079af87",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48816.json",
+    "bytes": 9405,
+    "sha256": "b2041a55df92d02ce997be893b74ecee814d8b88e27c53c63f37472cb91befd3",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48817.json",
+    "bytes": 9405,
+    "sha256": "d9e3f97b6e39f59e4ed1a1aa43601f9a57104fbb919fba7a9c9cbbbe99d95af8",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48818.json",
+    "bytes": 9415,
+    "sha256": "c7963b54713fdcec0f2e939a3960c47bf77b09cd56b47be3272c1ab4a4f08821",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48819.json",
+    "bytes": 9390,
+    "sha256": "aee327d8333b8372dec7a1814cf1413547b4c288f76f461bf44176e5c8923b1e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48820.json",
+    "bytes": 9432,
+    "sha256": "1075b11097ada025f3742a10ed4f3863694c5a9ce0bc0be8b992e77e79aa9ee2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48821.json",
+    "bytes": 9390,
+    "sha256": "72a1e7ec6f908304a202311e29694a459a188267c34e0795e8994621e184853e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48822.json",
+    "bytes": 9408,
+    "sha256": "c8f3027e0998537060d81059ae1bdb3856b1c076f192993266c8ea0e8a37c053",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48823.json",
+    "bytes": 9494,
+    "sha256": "55a5f1cfa63b7d39b65711ad734fbd363633134c4fbbeeea5d37379a6869b705",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48824.json",
+    "bytes": 9556,
+    "sha256": "6c66dd473e5394fe84d7c2461af27545eb76b92742f871bdcaf0a3fe1dbb66b4",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48825.json",
+    "bytes": 9417,
+    "sha256": "9bbaccd4e8221e42870752e272ddd040ee8b3f2cb686209dcfe07a2645c00cba",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48826.json",
+    "bytes": 9472,
+    "sha256": "0817782364be96591986db52b6a8b6a152a979702e212cdddfa661e0de0b621e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48827.json",
+    "bytes": 9407,
+    "sha256": "764c36b247b2edf5d501b0bd9dbab8bc63b52af12cf2c217fbd5a174013c33ec",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48828.json",
+    "bytes": 9404,
+    "sha256": "82f03379371902c6e860562374b9ea3ef1679aee10bd7917d2a3fe26677b8b56",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48829.json",
+    "bytes": 9406,
+    "sha256": "b15f4331f8099f2e15b9edfb18b1433507db8be756b1e3f52aeb88f47a42b51e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48830.json",
+    "bytes": 9450,
+    "sha256": "9609d40e62c54afdc8fc13fcea6d7519f59ef3459ed98bd029beb2cad23f7f45",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48831.json",
+    "bytes": 9493,
+    "sha256": "72485ada93264de84022e4776db68a372f1dd4a6ef0a4ec74f11bf843e259389",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48832.json",
+    "bytes": 9394,
+    "sha256": "4d9a324ab9a502f6d9f33f02a709046345ac73549692d7462db113fce4f695a2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48833.json",
+    "bytes": 9374,
+    "sha256": "20b1680b85ef20586789e0ae4d7e9d43af870cdcc2e8f2dc7e5747004b170127",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48834.json",
+    "bytes": 9405,
+    "sha256": "013cc387afd40c88668bbfb0339851313dfb7da84da76700fd35c48c57d0a96f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48835.json",
+    "bytes": 9464,
+    "sha256": "b51149aace74003c974ea572e54ec46f9967c4412b52ea73695b9d4f038c648e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48836.json",
+    "bytes": 9380,
+    "sha256": "7c436d492c92be05ffbaf75cc1402c6db59f8237524ce203c3551e586921dba2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48837.json",
+    "bytes": 9534,
+    "sha256": "5e993038bb6c5abd5b193eec5388033b735aece0fe9af22d85b3990fc18329d0",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48838.json",
+    "bytes": 9417,
+    "sha256": "b2d58f59009f4e784414bf6eeb6f254ef9416a138c58981c41849a7cfa919412",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48839.json",
+    "bytes": 9420,
+    "sha256": "8418214f05b42d09662d3694730f8add4278c4d7d9d3f3aa2e3fbf4d1fd812c3",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48840.json",
+    "bytes": 9404,
+    "sha256": "f0b377de9d824202bc7d99382a441b7569a2af7683f6473ea4fa29c953a93482",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48841.json",
+    "bytes": 9418,
+    "sha256": "d30da258feede88c818f71e2f570d543827740c37387dd8db975705524486d8f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48842.json",
+    "bytes": 9430,
+    "sha256": "5c49cc438dcf614529dc3dfb022a592750d2d70e6e5765e44e5729b3aae072bd",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48843.json",
+    "bytes": 9595,
+    "sha256": "9aa9d87460a412726198907d927943a0b77bcc617c821e6b9eeb213e78bf7d01",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48844.json",
+    "bytes": 9435,
+    "sha256": "52daeda7ee25c5b45a1fa4a2fb905c607e9b26dd11df55ff087131e2ebfcd28b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48845.json",
+    "bytes": 9418,
+    "sha256": "d4293577e79c0b54799c3dabf0fde1fa14f0a87decf0173032d328abd8f1512e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48846.json",
+    "bytes": 9456,
+    "sha256": "6dc19c7627b150f39f7434a609488fb22af6a69408a7d02b9486423831734bf9",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48847.json",
+    "bytes": 9450,
+    "sha256": "63a06fd3bf9a4927abbebe6628f4c920bd63f2868cc1219ea1550db1c8c976f5",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48848.json",
+    "bytes": 9449,
+    "sha256": "cde9dfd3463249708f797bc0c8290d1742211d9821c1e963f1d45c192aa3e02f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48849.json",
+    "bytes": 9400,
+    "sha256": "8e4fa0092a02bf5d0b62568d9ce6b046e0f5e0aaaf89c4cdff5371d68b7b7333",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48850.json",
+    "bytes": 9379,
+    "sha256": "fee07c43006d675c7041260b3fb447b6c78c12ad207f4dbb9700b3106ca8a42f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48851.json",
+    "bytes": 9415,
+    "sha256": "4a928d956279b3f758a1059d45e199b93fcf59e774d720dc135cd10340afebd8",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48852.json",
+    "bytes": 9391,
+    "sha256": "d7f53b224f5a82462edeafe371460ce80280390201e08a343226efbded13dc25",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48853.json",
+    "bytes": 9409,
+    "sha256": "936bb7001e87e6ffe6f57ca3b4b789ea35e043b154fa2a7ff9fb875e14ade71a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48854.json",
+    "bytes": 9484,
+    "sha256": "6459fff76282a6fe8714974edc187a7ea84139042179738c873ad77436924a68",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48855.json",
+    "bytes": 9467,
+    "sha256": "114dd07a7746534185c972927224c3207de10bafa47fdb5f3e7008b6ad9c8f00",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48864.json",
+    "bytes": 9206,
+    "sha256": "f5674a85fe1a6a6fa8203ce71082eeae5bf595ec1b4ef7a43b5b042d3487d799",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48865.json",
+    "bytes": 9281,
+    "sha256": "7e6da81137781d70dbf0837bddb174ec2385088285465590091a5caa5b7a0cc3",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48866.json",
+    "bytes": 9254,
+    "sha256": "bbc5ffd475ad43f8130d9c566d2174da36008bf2a351c16c707463f7de1f2170",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48867.json",
+    "bytes": 9230,
+    "sha256": "6f5ace8bcda5243d25b3d6418ea8e54fff4333f1d506bdb0dc81984e731ffab0",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48868.json",
+    "bytes": 9224,
+    "sha256": "a126ca221a8cc73d9e34b3ce12c04e63857e76380afa3ad6599e25d4480cb57a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48869.json",
+    "bytes": 9277,
+    "sha256": "93dcd390a5aee82e5b05cd24c7deba5f0d9c071056023cd789b798f561c50e3a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48870.json",
+    "bytes": 9287,
+    "sha256": "287ed6f7d35421ea3e96b13bb578e4c363d3dbeadcf3efe83b037af96d11e897",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48871.json",
+    "bytes": 9212,
+    "sha256": "3100cc012419a8adc9e4f9d5d65eacd43fa37f76e165a808f061610228eb5224",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48885.json",
+    "bytes": 9234,
+    "sha256": "8e1053b3e40d6ee8dc70f1c8ec8b71d122a0664cce55629730d9bbbca467a05b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48886.json",
+    "bytes": 9218,
+    "sha256": "c0e961f1c6c75d9bfe851e0089071a49f4c0678acb23f1e131271e6d8836a975",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48887.json",
+    "bytes": 9209,
+    "sha256": "73c166c03f0bac769e2badf4650c61202b5c17f0afb4289eb121e60c54e025ea",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48888.json",
+    "bytes": 9343,
+    "sha256": "51921b052666c3cbd3119171e904466f72b4a31792908d48c85576b1c6acfec2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48889.json",
+    "bytes": 9268,
+    "sha256": "da162231bb57d4938a137a2c75a73db91e10da16a3bff5c9ec6bf0d82de61ea1",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48890.json",
+    "bytes": 9210,
+    "sha256": "6f79e6425fbb180edaa32c536817652d870e90195895189b7b9da80c44a38748",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48891.json",
+    "bytes": 9205,
+    "sha256": "03b1f514bf22ce7ba0ae42a96b633f7cae423bebced4b2dddba188d6d2bd010d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-48892.json",
+    "bytes": 9258,
+    "sha256": "7f4ccb30d16b2dab5726487cf8636141b9a835a1f516f937524c4dd3db072a76",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498139.json",
+    "bytes": 9970,
+    "sha256": "3d67e8b29b4b803bbd71bd9c64dc4ed6f20e648d927c846668aacca78a574d6a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498140.json",
+    "bytes": 9958,
+    "sha256": "b6997553d5fe1deeb007f8b854ceffaa896f2759797379ad51a74421cf15ae7f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498141.json",
+    "bytes": 9959,
+    "sha256": "26fca7be9834ce258f4d4b7fc5c73f7e3f4a003a7b586294dd1a945b2e3e390b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498142.json",
+    "bytes": 9942,
+    "sha256": "4fb726e9ca125c7c0c094fc61a53557994f8b5c5b41c71299429408447740faa",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498143.json",
+    "bytes": 10026,
+    "sha256": "7948eb819bb592680e8d23c9d0213fcb8604daf5255c6e51f50677ab70cb8fc7",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498144.json",
+    "bytes": 9968,
+    "sha256": "631fefa6afba9630576c4bef5eb2ed44f98ddc8b6057940875ab27c2c5372f55",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498145.json",
+    "bytes": 9970,
+    "sha256": "0e734568e74e8c7dcf165136968405d3ab7b4b7707a7117b923f094af4bb2f5d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498146.json",
+    "bytes": 9976,
+    "sha256": "2397f1c0f39bf548308d47074c8385719c3e5e9ec95a18c28024dedf7611ff07",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498147.json",
+    "bytes": 10050,
+    "sha256": "cc057d8aef7350214f4e2d22f846dfbebaa5226c01e4786f60fc9db0cfc75422",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498148.json",
+    "bytes": 10029,
+    "sha256": "a93ac93c7fe2bce607c464302c9ae4afe420d753791d375793512cbd6149bb99",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498149.json",
+    "bytes": 9962,
+    "sha256": "e260bf6e8a0609102d448b5b162f1a01476b764c91b586b53523024b5991a609",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498150.json",
+    "bytes": 9961,
+    "sha256": "7de8f7b1908c11008f4906cf510b09228efdaa946025e04f0f8505a25ee4bd12",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498151.json",
+    "bytes": 9997,
+    "sha256": "ce00c39f9621c2904f4a631374cdc408f8ded0ac78fe0a9a474abac4a6e16bcb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498152.json",
+    "bytes": 9962,
+    "sha256": "9463c881897537c42613abc77d2ceba45cd6c1c239dbdcb51ee4b83298962219",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498153.json",
+    "bytes": 10003,
+    "sha256": "7a363eee72d4810b4d0c93eaeeeb3c997022942ec35b3205d4f141d9a0e1ac4b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498154.json",
+    "bytes": 9994,
+    "sha256": "09c6d78cd537813b2aa9c95596da739af482ce64b994855e7cab8818e4686286",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498155.json",
+    "bytes": 10154,
+    "sha256": "77ca8ae5b3e33dcd3d219c269909eee154ce7c7593578a9a8352d4bfb7869e6b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498156.json",
+    "bytes": 10130,
+    "sha256": "bd50a27df1532242ef926eedc3f74010825a508f5533ac75613c879b72cc04bd",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498157.json",
+    "bytes": 10150,
+    "sha256": "fabd48c67fd007deff2ca5c160c537ad471fb55ab16d4b9487c697ce487325d7",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498158.json",
+    "bytes": 10194,
+    "sha256": "c58429df7be98f262047771518414705eb3c6750a69da5cf7bf58054eb54b0e3",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498159.json",
+    "bytes": 10173,
+    "sha256": "d26ef2017d9b7d56c3b9b58609b9de04c87d1569ccd0789b09489e0deaf6a518",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498160.json",
+    "bytes": 10247,
+    "sha256": "2547f89787fe6cf0a332323f56539ff7bd394e8bd4466281d07704b43cecef16",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498161.json",
+    "bytes": 10211,
+    "sha256": "b793ecf4f593a601cd8541f93bc59dec1bdb3baf94a1ff9aa4702b9743f2b215",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498162.json",
+    "bytes": 10158,
+    "sha256": "c33738f6766e9459b304ffe8ca12c14d48dd1f36c2de37e723a1b8eae3ce0475",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498163.json",
+    "bytes": 10237,
+    "sha256": "61432dc3ff7f8914ca998dea5e5521f587b4821e0b806d0641cfe968a7fd36e4",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498164.json",
+    "bytes": 10134,
+    "sha256": "72f5e7836bc6a0d4beccc576bf9aa7b6529296bc44363ed7e2dde0961699a66f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498165.json",
+    "bytes": 10138,
+    "sha256": "6b3e207a1dbb84a406ebabbb84dbc3b64130f898b868424d57b51e9ae8b13503",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498166.json",
+    "bytes": 10165,
+    "sha256": "225e4413e4972d07f79514180cb646522283039a49216f07e5a25db4c78b76ce",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498167.json",
+    "bytes": 10128,
+    "sha256": "6bdd738b7539288faf1aec05c8e2692b2df02800622f32394c7169ba049c737a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498168.json",
+    "bytes": 10142,
+    "sha256": "c9188d2f17f88f5e1dcf97d92ac6c7622138fcfbc46e69d0297c4b535afab591",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498169.json",
+    "bytes": 10181,
+    "sha256": "2a3241fffcbbaad5626ea72a4fa8b3ef1a9ec0229b997d58da29acc8879c57e0",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498170.json",
+    "bytes": 10171,
+    "sha256": "cee6571048916d103652a64cba34719f15ef2514aa2fd25d34f2e3e9c6b40c38",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498171.json",
+    "bytes": 10183,
+    "sha256": "6b354b1cf0b2f6921c4a30b5970ec33c8eeb4c65968b9e3c79c37a124523c6cf",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498172.json",
+    "bytes": 10154,
+    "sha256": "44494fa70ecfdeec072722e674641776d05b0381b5f24cee873d8a4a8a13ee49",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498173.json",
+    "bytes": 10135,
+    "sha256": "da9f79b6cb008d2d9e3ce82eace17fe53b1c7b7455a4baf6df563475746945cf",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498174.json",
+    "bytes": 10207,
+    "sha256": "3ca5ff399695a5ea6a7b0b7195ab23ff3ee55cc0833ce65d0384e1d6314d81c5",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498175.json",
+    "bytes": 10142,
+    "sha256": "75254e2fb73e7986cea57a8e2169adb0143ad5261bb0788347f9166b10239a1b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498176.json",
+    "bytes": 10163,
+    "sha256": "1210570f46b9b96485242ba50946c06307706682b2af43bd91fab1f655e9e379",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498177.json",
+    "bytes": 10212,
+    "sha256": "fcf06615511b4bae16d15ddf3ef1bded7312a2d371753bdc040413344ce36000",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498178.json",
+    "bytes": 10157,
+    "sha256": "e53a65d032f34897fd723bbc9b85b56d6e823e9cc9123715f8b5a54da4700225",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498179.json",
+    "bytes": 10183,
+    "sha256": "0730f8a802c30ffc2f51dc222471da635c4c5a9294f0b60a18c93b499e11fb97",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498180.json",
+    "bytes": 10211,
+    "sha256": "18b7750b095f775acf7e44f31c0760138007ab59f5c09917eea64cf57c6f48e0",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498181.json",
+    "bytes": 10207,
+    "sha256": "1defff3b18356de9e2d255425767abcf998bd8fe42c7cacc28aa95700c086168",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498182.json",
+    "bytes": 10106,
+    "sha256": "4a93f6398ff9c2d08f77f028c1485809e740e8f776a31eea2e16086c10a256bc",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498183.json",
+    "bytes": 10090,
+    "sha256": "912a9780716a069da8686a33c8914b2d60eadfcf6b5f373b06570754a2750133",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498184.json",
+    "bytes": 10223,
+    "sha256": "1c03b32ebc4f8ae3dd8edd5cbd470247b9100b0393380f631c0719b7ef3953c1",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498185.json",
+    "bytes": 10183,
+    "sha256": "267ee059632e9bb4578685cfa402101376b6366f5706a30207416aaa88a8b2b2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498186.json",
+    "bytes": 10161,
+    "sha256": "3cea2c3b29c4d94130c28a2114ee206db99cad11d2fc35163fc15cb48a922039",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498187.json",
+    "bytes": 10199,
+    "sha256": "64a7ce419c60e35717fc9fb259a4a68bd52f2eb5d711dbef7388732d731dee33",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498188.json",
+    "bytes": 10138,
+    "sha256": "9aa53cc6fb4bad93f4ddb12387cb75f2063d11fc7a31df58ca1efbebc2ac2559",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498189.json",
+    "bytes": 10151,
+    "sha256": "186e6b4a505d3b64423f54d35d92b52b1d87600eeb0c0229d6643670bce1bda7",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498190.json",
+    "bytes": 10129,
+    "sha256": "d4214b8e9e18db2dd9df9117a0335de818c7647c7893bf0188ebf071a05ef17e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498191.json",
+    "bytes": 10227,
+    "sha256": "a652dfcc0e4d203fe344823e0ce960ac4e3e75fccdf9d575e7d7b680c5a1087b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498192.json",
+    "bytes": 10224,
+    "sha256": "dc904c7d3d3a72b8369c81174cfb38c918df6a07148e58028001cbcef32bcacb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498193.json",
+    "bytes": 10142,
+    "sha256": "04f6419732afd19c83445608994df6bbc13b4d0baeffee4d4901e1fdce6b3536",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498194.json",
+    "bytes": 10226,
+    "sha256": "508c40517b85835950a1b3395a359d80387d4dbf6a0494bef7daaa4db8114b58",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498195.json",
+    "bytes": 10214,
+    "sha256": "a04ee39d90a7211a8f8e83bb795ff46133933d375b2e770c0f172ffac5dc208b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498196.json",
+    "bytes": 10117,
+    "sha256": "c179d575cf3765677ce562812e78079e8d708a8fcc89f97d6d8e0c03f55dfa82",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498197.json",
+    "bytes": 10161,
+    "sha256": "7289e428df619d32b8324a171bcf8ac3aafce1d66c918af2489d8ff12c917719",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498198.json",
+    "bytes": 10194,
+    "sha256": "43f49d3dd138db7951c47bf2663fe318fe5232fdc093c9e8f90633e65e52c2bc",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498199.json",
+    "bytes": 10138,
+    "sha256": "bbd46663b0af0fbf975c3306140b79391b89a323eb5748f1f7327f6a6324f630",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498200.json",
+    "bytes": 10128,
+    "sha256": "2e8159bc8f2a2a5f3294bed98eac8a50198b7f6ca89227ea40425c7e5dcc5cd9",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498201.json",
+    "bytes": 10143,
+    "sha256": "a812e7e43b3cc9984a390dcef99c47642cd0d2761f49461233c6b879966b6e3d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-498202.json",
+    "bytes": 10183,
+    "sha256": "a67eeff1f9c3f1b40ab73036e8671e6b97785fa11008aa706117520b745a5290",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633787.json",
+    "bytes": 10195,
+    "sha256": "3df356f637fb6d8223c0fc9e5cb2f356d6b9b3f1b90b3865ae247479e816fd97",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633788.json",
+    "bytes": 10279,
+    "sha256": "72f1420b9afc375b994c2493ab71a5ed2a0668fb7a81c73f6ba2542a24a9bfc8",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633789.json",
+    "bytes": 10184,
+    "sha256": "62ad54b911cb7405a4c202fe6e6108e585caf5f5905077d8bbd43f94fdba8bac",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633790.json",
+    "bytes": 10208,
+    "sha256": "85b088e360c61307c43af6cfe6690fae69613825397df38c4afcde69e24d2388",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633791.json",
+    "bytes": 10169,
+    "sha256": "56347031c60c0f6cb38a41b39bf4f7e623f76f4d7443ee7894cf497234128d29",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633792.json",
+    "bytes": 10265,
+    "sha256": "63dd785011f1502b5d8b3c51c2e8c6163215aeb77a6b2516c66424f06eda7926",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633793.json",
+    "bytes": 10165,
+    "sha256": "c96bd70c6ec5608685577c944906550664d8cbdabcbb0c1ee5350c4de7d3f8fa",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633794.json",
+    "bytes": 10319,
+    "sha256": "dc9c88be6e246d9c39c7e602d1a06628c87b330c0df5784b94efc060dbff9750",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633795.json",
+    "bytes": 10234,
+    "sha256": "96293d6a01106b2d48db843dc2d5e23a647acf8f9674f7c7f8b49945b8b61f22",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633796.json",
+    "bytes": 10210,
+    "sha256": "264495e462e77974bc8d516edb92969369da1a2cb23b80c759638b8171b8abbb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633797.json",
+    "bytes": 10228,
+    "sha256": "2a4b2508551e3a0f88e882470e6d078b8e8e0bd7a271c3e811f8e48d7ef10c17",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633798.json",
+    "bytes": 10211,
+    "sha256": "24dda3f692b6182b89bd8b377f3e21924a22f33f576673c76378d898fd36f835",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633799.json",
+    "bytes": 10248,
+    "sha256": "c8c2d633822801d1206c96a5ccd9c9c8f0cf801714eb31882cdda35b99682b46",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633800.json",
+    "bytes": 10226,
+    "sha256": "19b3f1a59ac2d03176b560705fe9a6fde7f0aeeaa0a77353f042ffca66fb1a7e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633801.json",
+    "bytes": 10264,
+    "sha256": "d419949919f4500e93aff2c8768f66ecb7c394eec11122a4b2c719afcc5541c5",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633802.json",
+    "bytes": 10215,
+    "sha256": "bf5f4ab92014ad9032baeb535b4ad920dd52aba2c61fd043762911190668e2ea",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633803.json",
+    "bytes": 10212,
+    "sha256": "6dbec079e3cc749a07253644366a69b1b900163acbc362cf70a9d3c59ec95b43",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633804.json",
+    "bytes": 10247,
+    "sha256": "cc605338c11001359b3244146d1415d41c1673a76aef68410dfa18a48fb61972",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633805.json",
+    "bytes": 10241,
+    "sha256": "e6c0a476ae6ca7e963a8d2ede0529cd548f83ae9140b72d4a7aa9fd67ef62650",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633806.json",
+    "bytes": 10134,
+    "sha256": "d540755f74450fd8a3e93d2f632bafa2e41711e625452c823f21dbe1e4cf36df",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633807.json",
+    "bytes": 10238,
+    "sha256": "7ba64bc7f6140174e9e3993317f024bd0b538e327d102390d241885d1a400803",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633808.json",
+    "bytes": 10228,
+    "sha256": "c01222924779b0b4c0ea680849e7d41e309a103ab7aaf3e775eb7ea9f7a5cbad",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633809.json",
+    "bytes": 10273,
+    "sha256": "82376812474dd825f581a38b9f5928be1d69ebc8f788cc4da5a40d610dcf502f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633810.json",
+    "bytes": 10214,
+    "sha256": "8a62d2a0985ddcc7eacf6be84f80bf448359c11eae9f16a976f243236faae40e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633811.json",
+    "bytes": 10217,
+    "sha256": "fe681f03ff081a9a8af150fbdac9aeab2e5f23c804f0574768788ff801ffd40a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633812.json",
+    "bytes": 10168,
+    "sha256": "44af39ac9dbda048d06359322498c459e9db2552a8356b1817b65fb63425e954",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633813.json",
+    "bytes": 10264,
+    "sha256": "7ba8dd243c11b4c6c127b5a6a4389169b63ec8223503e82084402d6dc837cccb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633814.json",
+    "bytes": 10267,
+    "sha256": "85baf2a012719506fcdb48ec255d8f728aa13005f40c1a5f321fa5f914ad4749",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633815.json",
+    "bytes": 10267,
+    "sha256": "406aef779a2e23a22b4e4161b90cf7ef6a5330fdf9d92420c140481c83a675d2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633816.json",
+    "bytes": 10207,
+    "sha256": "834cebaa9b8c58b2b570e53bed1df14f586a622cde128773b9c592b391b72985",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633817.json",
+    "bytes": 10243,
+    "sha256": "1d9d4666af4696332fb15e59b65932b5efa4e312d55e62111ad0a07f934d500f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633818.json",
+    "bytes": 10243,
+    "sha256": "800e0b3c0ed77d33b2c93d8b9fd11a134672a3b6ee97401307e1d3781646228d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633819.json",
+    "bytes": 10255,
+    "sha256": "7f11a66f1d4fd18d11a1f4165ac9d99c873f49e4b4f44f3fd91af0b44d78906f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633820.json",
+    "bytes": 10194,
+    "sha256": "3275dce2d152efd3c0ba6a71b251a6a08abe5ca42190be7f4ab8cc41d10b327c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633821.json",
+    "bytes": 10223,
+    "sha256": "dfc4f52d97375eb85ed71913e0922b7c274ad9967429383b9769825bb8118325",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633822.json",
+    "bytes": 10219,
+    "sha256": "6cee9402ed08dc8135763b7ae3e8de56f114e0d8cffc1dc0ffdad5b54ac96d0c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633823.json",
+    "bytes": 10228,
+    "sha256": "b0da7c0008fceb59ef723d3885dabeff56b6f161acc89e0205d42669bd5b25a5",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633824.json",
+    "bytes": 10237,
+    "sha256": "dbf341a566b22944fb1a03b57dd269a04eb81513ac9b11ac67518c6cc76f89a3",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633825.json",
+    "bytes": 10214,
+    "sha256": "4d4199ecc39fdf884a946abb9b234345420d13bc90e5a1858d1e4100e9c7a08a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633826.json",
+    "bytes": 10253,
+    "sha256": "3fff1a2d8e6bdf513be50240e435220c572e7d3ec220aecd6090f435435a0f55",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633827.json",
+    "bytes": 10293,
+    "sha256": "03d587d988c6ff78ebca547e3b09be2707c679529c7cf56e85f0fa72c45a82da",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633828.json",
+    "bytes": 10170,
+    "sha256": "bdc12998c3218d5d59c09e490e5883197c2e68c4e9e99707d05be114d97fa210",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633829.json",
+    "bytes": 10223,
+    "sha256": "51216be31583a607a1cdc224b79352f4d7875010b6e3f18e73db686d153addd0",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633830.json",
+    "bytes": 10217,
+    "sha256": "07d132a017e243533e60efb3dc001a14d4012dbed3b8e616243467031ee8fc59",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633831.json",
+    "bytes": 10232,
+    "sha256": "b25d2fdf5d5fa67250494700220ba27893c49aa80aa9435165536d6b86b98093",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633832.json",
+    "bytes": 10293,
+    "sha256": "1f1365d7c69923aebd582df0fc1544da630f825e24acfeb4151a99248effb67a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633833.json",
+    "bytes": 10250,
+    "sha256": "52101c21a0e7801b5ac26cbe624fb76c8265fe636e7a5619dfecd1d946032733",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633834.json",
+    "bytes": 10218,
+    "sha256": "3dcaa5e8f0a3930e047a93342b8931eccb5ebadbfa4ba1ea991043e87bc26d40",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633835.json",
+    "bytes": 10110,
+    "sha256": "d4df87c4db8260729f87c171e56304a52aebd22ca45b58c0fb79d9f2a4f3162c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633836.json",
+    "bytes": 10106,
+    "sha256": "27bf5058b2887216de9d9ccf61adbf114c1944503a617737f4415f5a8f46a075",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633837.json",
+    "bytes": 10029,
+    "sha256": "91e6a5a7b7587b1e84914cbeaf52ee10348904c25af570ce550cb3f1f197fe96",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633838.json",
+    "bytes": 10054,
+    "sha256": "4e45e87db4098485764e6c44130425529c7e0659c1801135a482381e4d33496f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633839.json",
+    "bytes": 10075,
+    "sha256": "04e5085ba0ca33b5739072b147d65008a21f2a2bb5d455b0738cbb6ccd07cd94",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633840.json",
+    "bytes": 10069,
+    "sha256": "ba218555fb649d49a37c198b81db77fc9a1122660f7f1c3c7f28487569364ffd",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633841.json",
+    "bytes": 10058,
+    "sha256": "45d5a706cb3e11d981d02095697bf7c58d4e0394cc0e02d47784bd5c98242ec7",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633842.json",
+    "bytes": 10095,
+    "sha256": "f8581b9e7ae5b9847448a94039b2566b21695eb02577b0c21f6e79ab3d942978",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633843.json",
+    "bytes": 10089,
+    "sha256": "22fec3726c68e26de506d040fd251e77bc0aa07c599153d220c5e4ae6313995c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633844.json",
+    "bytes": 10146,
+    "sha256": "bd30db09b0b991265bc21cc6b520206899566bb897cdbc2d07bbdd1267e3b435",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633845.json",
+    "bytes": 10077,
+    "sha256": "0f668777a1d69a4eb629b5671ad141ac50c22addc9e5717f90ec559735ce8d32",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633846.json",
+    "bytes": 10044,
+    "sha256": "da09e5c7168c2c820b64e67f0a8cea71279078382a765ef96d35296b7f04db68",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633847.json",
+    "bytes": 10079,
+    "sha256": "4451c51f4f37c51dc75c9cdfb3b5af0d109d16297510c3bec47d49e3df71b974",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633848.json",
+    "bytes": 10058,
+    "sha256": "9f729ad6387080932de2e3086e3cc33c79964d80464aef9b3fdd40a24ba69feb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633849.json",
+    "bytes": 10037,
+    "sha256": "191ddf6dc5fee39eea118d0e424a70c3e90a72f09f5afa33ff5a3cb451b9d39f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-633850.json",
+    "bytes": 10074,
+    "sha256": "8f9d3c66f1007934c3ab3a303d831538d38c5b55d56b3ecc92f0531e153fe95b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760414.json",
+    "bytes": 10275,
+    "sha256": "347d00a3f23aa8bdc04836645b6e42984362d784127497a444d5df3d4683b6c2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760415.json",
+    "bytes": 10303,
+    "sha256": "60da32056bf8dffaa084a8f2367e6f80af4c597243e57bf69964773f6bbf3b03",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760416.json",
+    "bytes": 10337,
+    "sha256": "17f51f60c806537385ac7aaea7bc6df53bee651f4758012392921200b00e85e6",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760417.json",
+    "bytes": 10324,
+    "sha256": "cf32f4f9adaa771986a7d443a39cc5847fd64a079916f1bc61171f8263a280d4",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760418.json",
+    "bytes": 10224,
+    "sha256": "1dc5c39d81f9aa7a0acaede54387a6d3a20bea09ddb2e98b9e4287cef2fd57cf",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760419.json",
+    "bytes": 10224,
+    "sha256": "0b4c52af942397a2fd20748134045e08a75a5e20d8a3e5377f3e566fe9292e45",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760420.json",
+    "bytes": 10222,
+    "sha256": "6ccbbeb830488665ab3c17e4ed274a52cc5c63898bbbbae6f62559dbdd51f154",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760421.json",
+    "bytes": 10258,
+    "sha256": "729018927b216c10006f068e8d0dbb66f156e98b5ee8cbc1e99047b5967bfd5c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760422.json",
+    "bytes": 10268,
+    "sha256": "d113da2282ee0afba118ccce9a774467132399028cda639e66c23650bfc51404",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760423.json",
+    "bytes": 10294,
+    "sha256": "e349807f7ae36b0ff41117717e34bab93be09e0e79b96dd7546af94ef84267cc",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760424.json",
+    "bytes": 10212,
+    "sha256": "b3f54e7dbf5ffc6e9f6f1ca5d579d2ed341752d2300693286824b4a79a9b06eb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760425.json",
+    "bytes": 10242,
+    "sha256": "8ff7adaec669e0c02885e11cf88c9a2c2b56b658a05285ddeb72831bc973fad5",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760426.json",
+    "bytes": 10184,
+    "sha256": "c14a386f2b7378486b55f5e7377f0b437a036189e82b33a29725c209c3de76e2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760427.json",
+    "bytes": 10193,
+    "sha256": "c1c3a623a8c6ea30e9415f0c337092db6888f4fb5895b397eff69034868bfb1f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760428.json",
+    "bytes": 10217,
+    "sha256": "94ba023a1b0fa875f6450d97dece71aa25f4a34f327c26166d42363c650ff931",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760429.json",
+    "bytes": 10233,
+    "sha256": "672f5e3651ed334900023cb85bd50f5f50e90388a9ffe49dbafe2fd8fcc03916",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760430.json",
+    "bytes": 10216,
+    "sha256": "bdffc6a6be46c40d456988248e4ea24caa5b15d58cef2d442ef9d0b45b0b9d86",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760431.json",
+    "bytes": 10226,
+    "sha256": "d4f939538c602134107278cb82c0ff7dc3f82363bef107e04f7d78904b73e02f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760432.json",
+    "bytes": 10234,
+    "sha256": "c0d3468c12567b77e84f11c3d572b176fb5efdb0295820ff88f08afd8f48f7d2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760433.json",
+    "bytes": 10277,
+    "sha256": "4474004dc3e3d6921705ea7e181d6636a27f9681a551be8472d5dc445c37aeb4",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760434.json",
+    "bytes": 10148,
+    "sha256": "011046070cd8fec7dd70e7bd7f3bba90053086ef51865a5302a694a16894e4c1",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760435.json",
+    "bytes": 10171,
+    "sha256": "26cba0caabb3e554c261ccfc7b59be2f1c8d7bd1e4251c0c6f8d7c9ecd07681a",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760436.json",
+    "bytes": 10290,
+    "sha256": "7fd769de86541ef10339e56a7283848a980eb2d697152e72c60e819b1e2c2c8d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760437.json",
+    "bytes": 10227,
+    "sha256": "7678bb20c9779734c65bc89de6c9029f301889b47b90e0f92ac72987ee3cbc92",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760438.json",
+    "bytes": 10287,
+    "sha256": "4f6921d4395abe41789bbc817dd4ed32e16e9d448d9bdca3eb60c62893f6437e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760439.json",
+    "bytes": 10405,
+    "sha256": "cec85f8203faf416037a2a7e88051420b725bd39d66e4a9ee77af1e4e8947d5c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760440.json",
+    "bytes": 10164,
+    "sha256": "56ef7198cb441d0b05d87e9140965d9c5738c5430ad95c00cc71c3d84ac145d1",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760441.json",
+    "bytes": 10259,
+    "sha256": "c5531d11710bf1931f61ea17bdf7e3c8ac8393382622db5b671bba0ea3ba0267",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760442.json",
+    "bytes": 10337,
+    "sha256": "5bef2fa92338d1ab1b8a00b9ffe23d0bea3631df659225b11167cc1dce6d0c69",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760443.json",
+    "bytes": 10250,
+    "sha256": "bffb0345737631f6d42a3ad05ecc33d09337ca50450c55641d9397618d272561",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760444.json",
+    "bytes": 10198,
+    "sha256": "791da2f2977c2bd600e56bbae5c1b31f04cbfd2f3be58aca95b3c5fbd6f48f34",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760445.json",
+    "bytes": 10249,
+    "sha256": "caaf639f58b5a17fcefbf50e92e47ec73a5ff9a444d4083899d0bb2cc8961cfb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760446.json",
+    "bytes": 10236,
+    "sha256": "06025acb018588f529ede5f3731ca286d3f34416526fa9178b5877f968b196de",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760447.json",
+    "bytes": 10288,
+    "sha256": "5ccc01452227a9ca578baa55fbf4097f0bf675cb5a474811bc9f014d560b3e90",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760448.json",
+    "bytes": 10288,
+    "sha256": "c6dcd43bce267e7ad9452b75da2c8c9ee34a5fc8a2bf786881f2e030f93752e3",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760449.json",
+    "bytes": 10200,
+    "sha256": "742d0d410dbbe43e1d878c1155b4f5591ae645f6076fa37a55cb9c09ba2a9ec8",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760450.json",
+    "bytes": 10246,
+    "sha256": "14fa3061c61bb79d1a4385584022c84cf546f8ea2f03859bd811c3dc9f382077",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760451.json",
+    "bytes": 10148,
+    "sha256": "7d293893b232f2202875397f0f72c7dd5cb0156952526817c8f1000298cd3ac9",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760452.json",
+    "bytes": 10278,
+    "sha256": "b7e70aee3b8912063ca5499472f9ca00c788028fb6c02a5cc823ee66d6d474ad",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760453.json",
+    "bytes": 10239,
+    "sha256": "38c8bf6ddb80d8140dceba421f198d3749a0c9e8800da50c42f047db8278ac0f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760454.json",
+    "bytes": 10212,
+    "sha256": "3e7a4fc020f65eb83adb9bdf9625c03ad785448c585de2109a3c1d7fc94a3a3b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760455.json",
+    "bytes": 10198,
+    "sha256": "63c862d11b1ec16c388716ef77cce1d3925a4defeb60cb4a683889122e7e1896",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760456.json",
+    "bytes": 10279,
+    "sha256": "32f48ffe5d0e90fec3d8cf7d36cf2b26ec64d205dceba5d553a14190d844b1cb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760457.json",
+    "bytes": 10207,
+    "sha256": "77f298733b91273dbd3c22d02bf55551c844316865aabc394179d057d676e4a6",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760458.json",
+    "bytes": 10147,
+    "sha256": "ef11dc254ac9165477212518a368ec28e444a1720093d7d000e47fde9fb8ae1d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760459.json",
+    "bytes": 10241,
+    "sha256": "ce62d3fdca33086bb8d4adf3f14d636821b96a989075dcb848540b7bc3439dc7",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760460.json",
+    "bytes": 10189,
+    "sha256": "483a0b347f86d8c75c852661fc521c6dc21287cd9c2e1f8104136bb11914602f",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760461.json",
+    "bytes": 10261,
+    "sha256": "d054aa1b96222ebd5c3c90c6e302509bd88f5f1f45c13322e6d81add331cb8a8",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760462.json",
+    "bytes": 10311,
+    "sha256": "36b02df2e1bcd335740971541565c8b5b155890c38a4f30f09700ccf87d34dd5",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760463.json",
+    "bytes": 10263,
+    "sha256": "7482f678b0f1c18fd6430ae1b9057cea512cf737b382a77afbb9cb95e4d39010",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760464.json",
+    "bytes": 10229,
+    "sha256": "326c544308dbbd3e0e99649dda7de4c22eb72764343a47ab709fb11610812a48",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760465.json",
+    "bytes": 10219,
+    "sha256": "4009009554be4a8a1ab64f669d416d2c343df3525b4f0cef4920293e8d241fbf",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760466.json",
+    "bytes": 10368,
+    "sha256": "e784c15d5dbed33cdd46a2399b82965b0676d3e0234d8e059135164824db6af7",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760467.json",
+    "bytes": 10211,
+    "sha256": "f905c95261faec019a4cd7a94b4b880e4b82f8d456a88b0246558314e2f27785",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760468.json",
+    "bytes": 10254,
+    "sha256": "04bf227edc34ee0450d2d1c291c989ad6699041a7032453fc90f35b023c5f066",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760469.json",
+    "bytes": 10247,
+    "sha256": "675f8360592a984b3b45dd64ac4e6cd4692f2ef61bd8295b742f9c43673b7380",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760470.json",
+    "bytes": 10264,
+    "sha256": "1a0bc39c53929a8772cf90a4a5966761cba6ae5e7725c080046fa81d90f6159d",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760471.json",
+    "bytes": 10179,
+    "sha256": "70ab03927cb56409a3418f486e655eb7df6f67eda3301e138a7e45cd7e899768",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760472.json",
+    "bytes": 10276,
+    "sha256": "7e06de6c9c827586d0c6bdf983962cd1834b41ad8ebe296044639b1d1e77ae79",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760473.json",
+    "bytes": 10304,
+    "sha256": "7b1fb0d2c64ecbe27119022226663a4227a0b26e51a7d9cd726406b30862356c",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760474.json",
+    "bytes": 10230,
+    "sha256": "975a74b260ab8015fcd405e448b6199a6c2fb69ff794e5d912512ade97517923",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760475.json",
+    "bytes": 10201,
+    "sha256": "27288ec58123651eff8875c60dc3e5fea900416ce4314a5b4679488adbc53631",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760476.json",
+    "bytes": 10142,
+    "sha256": "fbe3b87a4ef5cf14e83933a5dfdd13a95dbcb7aeefa5cc4687ee33dd1c370a25",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760477.json",
+    "bytes": 10292,
+    "sha256": "9da64cb9cd76224a1f69d92223c1c12fa8afdc25ffc71015a0ce38f9881e9b03",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760478.json",
+    "bytes": 10278,
+    "sha256": "c4fec776ad0b244cf76d7eea7bd784ab38bc1716b978c642102031c92476986b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760479.json",
+    "bytes": 10200,
+    "sha256": "0e7d1d2972d811a4a5858bf7f2c515b4dbf832dabab4b60dcd29b34ae1b5fd1b",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760480.json",
+    "bytes": 10206,
+    "sha256": "f8d937b7b8ecd9f710ba74c2e81a2106da37b56fee30574bce93fbe5dd465272",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760481.json",
+    "bytes": 10217,
+    "sha256": "cf83827f22281ae3eb921e94ca18336c8a5e01f4059070d8dfbc904115ade2a8",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760482.json",
+    "bytes": 10251,
+    "sha256": "534b890cdcd972d4ec03d6d0c47b3c554aff5883f4759061bf8dc0d5df397928",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760483.json",
+    "bytes": 10246,
+    "sha256": "2fdc9fa43e4c5dabcf9f6a0f40d4a4f06cdeb725f142b818efdb8ee39e3a0745",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760484.json",
+    "bytes": 10181,
+    "sha256": "bb34570cb84e7631bed83c1447796bae2a8c13e9e772f7ad89073699a92c8cd4",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760485.json",
+    "bytes": 10202,
+    "sha256": "2cc4c03f2694fad88dfa91a13baa0aa635cfd2f7bc1168f55c5c2ffe956e9d22",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760486.json",
+    "bytes": 10080,
+    "sha256": "3041b3b0482fb84c271f60e36bc6b543f83d6a039aa919427cccd63f2ef4f9d6",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760487.json",
+    "bytes": 10015,
+    "sha256": "8d5f783a80c43f088ef122a03a4d9ef3959a0718bf12c7e8ac43c94774d5eb0e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760488.json",
+    "bytes": 10161,
+    "sha256": "3ec343b6c801ddfbeb0ca7d29e2e412b3c53ebb17f59b041c522a5fcc01a1af4",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760489.json",
+    "bytes": 10112,
+    "sha256": "d2dfdb4b4d72bdae91cc6309409b191513188ef25241ace7ee0dad39cc1442fb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760490.json",
+    "bytes": 10043,
+    "sha256": "6268ea9f9e5b2747df979a84f9af9650ce39e0568ae0380ef6a892b0f28099c1",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760491.json",
+    "bytes": 10040,
+    "sha256": "a01156cbfdd84288947cd4bc1a13a010127eda897218007620b98a72433f310e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760492.json",
+    "bytes": 10024,
+    "sha256": "66b3cc9968908b3c56cd0ecec92e12ca8787a542c38ea3b40b3a52a02ea6dfa3",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760493.json",
+    "bytes": 10030,
+    "sha256": "f7e786f569dcd8e77fc1b77333d14eef7cd59ca4f08884ca9f315ef26a7900d1",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760494.json",
+    "bytes": 10211,
+    "sha256": "e0ec29127b8b73e0757eab17575d97ef9e5759081163f961e8eeb44fe2653017",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760495.json",
+    "bytes": 9999,
+    "sha256": "25afbd1ccb88a228663b4dd086e14962f2cf99d70b0a421d94bf586ace80e9e2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760496.json",
+    "bytes": 10069,
+    "sha256": "df445f6bc1a5beb9107c116927567e51c10c97b867333a0fa613c6483df39ab7",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760497.json",
+    "bytes": 10031,
+    "sha256": "2ccf6d0a14fec62dcc21ca4e3d73cff1b088972154897d03efb4421004fe2b65",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760498.json",
+    "bytes": 10051,
+    "sha256": "c725589f0fd9170b32394ea98ce45d763aa523d2e013f82919fadcff094c26a2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760499.json",
+    "bytes": 10110,
+    "sha256": "d4e07290b959af7ad39676f3c5d73e3f075c0861ba45222c9351c53ec091c1bc",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760500.json",
+    "bytes": 10139,
+    "sha256": "2d3757778bbb5d12af680f8fbfc4e05a2226999763ed9ed9ecf89339cd84bcb6",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760501.json",
+    "bytes": 10026,
+    "sha256": "d7b95c18b5345ef51c62025b74345e6b812166187dbacdac8b5e0854f7e4f13e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760502.json",
+    "bytes": 10027,
+    "sha256": "266fc99be8f7971575eb8cb4848fa2df5e4d13a02ca4c52d1f828e0a2bcc3b09",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760503.json",
+    "bytes": 10058,
+    "sha256": "1328bece2b83ce8f210d2f749aeb612b0e76dddcbe981a209b292e401e977bf4",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760504.json",
+    "bytes": 10027,
+    "sha256": "88bb80119e16a43d6c7c00d6fe274d42a0d18bfd94dc911f2fba6e22f064e990",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760505.json",
+    "bytes": 10013,
+    "sha256": "5795ac74b597b117f934f2e6292f7ab320590367015271dfa897f44c16808af7",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760506.json",
+    "bytes": 9986,
+    "sha256": "38035a665793c3a156bf30c9c43ec2155f8d9c6855dc72c9bea0a59ec4a4a2b7",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760507.json",
+    "bytes": 10083,
+    "sha256": "95c04e41de3efc828cb4abfdbbe4508adb2d74b4efe10883210c0f096672db9e",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760508.json",
+    "bytes": 10134,
+    "sha256": "7e5dbc6ef9f6b82daa1cb70c512490032b9f9a84b253519a47ca600134abab61",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760509.json",
+    "bytes": 10068,
+    "sha256": "77adc0ce8eb6215a2209bbc6cdafb0296acd4c45a5cf2afd885f883798a9fceb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760510.json",
+    "bytes": 10020,
+    "sha256": "266e4253fb174cc4535b3f751af5fb1ada09451232b47796e4175c46502bbf67",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760511.json",
+    "bytes": 10029,
+    "sha256": "2971c3cbc9619206d75bf28aabd0d51101c12bc976b9554410d76b816ff7f2bb",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760512.json",
+    "bytes": 10014,
+    "sha256": "f3f113e50e632aea95e8573462e395b7eded45a5a21d19979fba84f7e27e12f9",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760513.json",
+    "bytes": 10100,
+    "sha256": "f363c919fdb80f47da0a9cb6c37ab6a610771bb02ddadf37f062f0961eae26c2",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760514.json",
+    "bytes": 9989,
+    "sha256": "b4dd59a69dc4c4ad0d23a521dc174ed33d7fa113f9a73960aa4de096ed9df745",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760515.json",
+    "bytes": 10053,
+    "sha256": "4742ad5d28d6c7b754d306b041a8a118983a2552e3a901408d0bf4c53143e4ce",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760516.json",
+    "bytes": 9983,
+    "sha256": "05109ca2bd84c8a16d27097f9f7f77b15dd135f9d03fa215acaae8ff29d0b167",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/espn/stats-760517.json",
+    "bytes": 10027,
+    "sha256": "65ea0172626bbf2ee85ae73f1f663b72b74e37e9dcf23a8b48b64b4e60184f38",
+    "collected_at": "2026-11-28"
+  },
+  {
+    "file": "sources/baseline_match_ids.json",
+    "bytes": 1280,
+    "sha256": "5c3aaee393685a97470c48317f06084569a8299f9e6a555eadbd7268a32eef33",
+    "collected_at": "2026-11-28"
+  }
+]

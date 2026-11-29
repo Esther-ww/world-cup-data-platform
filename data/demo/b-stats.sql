@@ -1,0 +1,8 @@
+INSERT INTO match_team_stats (id,match_id,team_id,possession,shots,shots_on_target,corners,fouls,source_url) VALUES (1,8,7,62,11,9,3,9,'https://www.espn.com/soccer/matchstats/_/gameId/383300');
+INSERT INTO match_team_stats (id,match_id,team_id,possession,shots,shots_on_target,corners,fouls,source_url) VALUES (2,8,8,38,13,6,1,18,'https://www.espn.com/soccer/matchstats/_/gameId/383300');
+INSERT INTO match_team_stats (id,match_id,team_id,possession,shots,shots_on_target,corners,fouls,source_url) VALUES (3,7,5,57,9,6,4,5,'https://www.espn.com/soccer/matchstats/_/gameId/383301');
+INSERT INTO match_team_stats (id,match_id,team_id,possession,shots,shots_on_target,corners,fouls,source_url) VALUES (4,7,6,43,13,11,1,18,'https://www.espn.com/soccer/matchstats/_/gameId/383301');
+INSERT INTO match_team_stats (id,match_id,team_id,possession,shots,shots_on_target,corners,fouls,source_url) VALUES (5,2,3,58,9,5,2,11,'https://www.espn.com/soccer/matchstats/_/gameId/383302');
+INSERT INTO match_team_stats (id,match_id,team_id,possession,shots,shots_on_target,corners,fouls,source_url) VALUES (6,2,4,42,10,4,5,12,'https://www.espn.com/soccer/matchstats/_/gameId/383302');
+INSERT INTO match_team_stats (id,match_id,team_id,possession,shots,shots_on_target,corners,fouls,source_url) VALUES (7,1,1,58,14,9,7,5,'https://www.espn.com/soccer/matchstats/_/gameId/383303');
+INSERT INTO match_team_stats (id,match_id,team_id,possession,shots,shots_on_target,corners,fouls,source_url) VALUES (8,1,2,42,10,4,3,21,'https://www.espn.com/soccer/matchstats/_/gameId/383303');
