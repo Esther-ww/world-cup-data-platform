@@ -104,7 +104,7 @@ README.md                  验收命令与测试说明
 1. **PHP 版本口径**：README 与部署文档写 PHP 8.2+，本次与既往测试均使用 8.1.34 通过。建议最终文档改为“PHP 8.1+（实测 8.1.34）”或补一次 8.2/8.3 实测。
 2. **旧测试 `b_smoke.py` / `c_smoke.py`**：基于 2014 独立演示 schema，与 B 历史版库结构不同，不能直接在本基线运行（`c_smoke.py` 初始化库缺少 `competitions.year`，首页由 B 赛程接管后返回 500；`b_smoke.py` 仍断言 184 名球员）。当前准入门禁为 `history_smoke.py` 与 `c_acceptance.py`。
 3. **MySQL 8 安装**：本次验收使用 SQLite；B 已有 MySQL 8 空库安装记录（18 表、27 外键），但成员 C 本轮未在本机重新执行。
-4. **个人作业**：已补 `data/personal/C/数据库工程作业.zip`（图书管理系统 PDF + SQL），并在 `src/files.php` 与初始化 SQL 中登记；需在干净部署中实际下载验证。
+4. **个人作业**：已补 `data/personal/C/数据库工程作业.zip`（图书管理系统 PDF + SQL），并在 `src/files.php` 与初始化 SQL 中登记；已在干净部署演练中实际下载验证（A 33,585 字节，C 1,475,677 字节），详见 `data/team/干净部署演练记录.md`。
 
 ## 6 结论
 
