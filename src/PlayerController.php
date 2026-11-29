@@ -193,8 +193,8 @@ try {
                 }
                 $nationality = c_post_str('nationality', 60, true, '国籍');
                 $position = c_post_str('position', 2, true, '位置');
-                if (!in_array($position, ['GK', 'DF', 'MF', 'FW'], true)) {
-                    throw new DomainException('位置必须是 GK/DF/MF/FW');
+                if (!in_array($position, ['GK', 'DF', 'MF', 'FW', 'UN'], true)) {
+                    throw new DomainException('位置必须是 GK/DF/MF/FW/UN');
                 }
                 $m->playerSave($id, $name, $nameEn, $dob === '' ? null : $dob, $nationality, $position);
                 $_SESSION['flash'] = $id > 0 ? '球员已更新。' : '球员已创建。';
@@ -328,7 +328,7 @@ try {
             $q = c_get_str('q', 50);
             $teamId = c_get_int('team');
             $position = c_get_str('position', 2);
-            if (!in_array($position, ['', 'GK', 'DF', 'MF', 'FW'], true)) {
+            if (!in_array($position, ['', 'GK', 'DF', 'MF', 'FW', 'UN'], true)) {
                 $position = '';
             }
             $perPage = 20;
@@ -410,11 +410,11 @@ try {
                 $data['edit'] = c_get_int('edit') ? $m->teamFind(c_get_int('edit')) : null;
             } elseif ($tab === 'player') {
                 $q = c_get_str('q', 50);
-                $total = $m->playerSearchCount($competitionId, $q, 0, '');
+                $total = $m->adminPlayerSearchCount($q);
                 $perPage = 15;
                 $pages = max(1, (int) ceil($total / $perPage));
                 $current = min(max(1, c_get_int('page', 1)), $pages);
-                $data['players'] = $m->playerSearch($competitionId, $q, 0, '',
+                $data['players'] = $m->adminPlayerSearch($competitionId, $q,
                     $perPage, ($current - 1) * $perPage);
                 $data['total'] = $total;
                 $data['pages'] = $pages;
@@ -430,7 +430,8 @@ try {
                 $data['team_id'] = $teamId;
                 $data['team'] = $teamId ? $m->teamFind($teamId) : null;
                 $data['squad'] = $teamId ? $m->teamSquad($competitionId, $teamId) : [];
-                $data['available'] = $m->squadAvailablePlayers($competitionId);
+                $data['q'] = c_get_str('q', 50);
+                $data['available'] = $m->squadAvailablePlayers($competitionId, $data['q']);
             } elseif ($tab === 'lineup') {
                 $data['matches'] = $m->matchList($competitionId);
                 $matchId = c_get_int('match');

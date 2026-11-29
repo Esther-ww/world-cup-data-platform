@@ -31,7 +31,7 @@ if ($position !== '') $query['position'] = $position;
   <label>位置
     <select name="position">
       <option value="">全部位置</option>
-      <?php foreach (['GK', 'DF', 'MF', 'FW'] as $code): ?>
+      <?php foreach (['GK', 'DF', 'MF', 'FW', 'UN'] as $code): ?>
         <option value="<?= $code ?>"<?= $position === $code ? ' selected' : '' ?>><?= c_position_label($code) ?></option>
       <?php endforeach; ?>
     </select>

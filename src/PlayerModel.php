@@ -72,10 +72,19 @@ class PlayerModel
      * 公共读取：届次、球队、名单
      * ------------------------------------------------------------------ */
 
-    /** 独立演示只加载一个届次；联调时可改为从 B 的赛事模块传入选中的届次。 */
+    /** 独立演示只加载一个届次；联调时从 B 的赛事模块传入选中的届次。 */
     public function currentCompetition(): ?array
     {
-        $id=filter_var($_GET['competition']??$_GET['comp']??1,FILTER_VALIDATE_INT);return $this->row('SELECT * FROM competitions WHERE id=?',[$id?:1]) ?? $this->row('SELECT * FROM competitions ORDER BY year DESC LIMIT 1');
+        $raw = $_GET['competition'] ?? $_GET['comp'] ?? 1;
+        $id = filter_var($raw, FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
+        if ($id === false) {
+            throw new DomainException('届次参数不合法');
+        }
+        $competition = $this->row('SELECT * FROM competitions WHERE id = ?', [$id]);
+        if (!$competition) {
+            throw new DomainException('届次不存在');
+        }
+        return $competition;
     }
 
     public function competitionFind(int $id): ?array
@@ -183,6 +192,44 @@ class PlayerModel
                     s.shirt_number, t.id AS team_id, t.name AS team_name, t.country_code
              FROM players p
              JOIN squads s ON s.player_id = p.id AND s.competition_id = ?
+             LEFT JOIN teams t ON t.id = s.team_id
+             $where
+             ORDER BY p.name
+             LIMIT $limit OFFSET $offset",
+            $args
+        );
+    }
+
+    /** 后台球员主数据：列出全部球员，未进入当前届次名单的显示为“未入名单”。 */
+    public function adminPlayerSearchCount(string $q): int
+    {
+        if ($q === '') {
+            return (int) $this->scalar('SELECT COUNT(*) FROM players');
+        }
+        $like = '%' . $q . '%';
+        return (int) $this->scalar(
+            'SELECT COUNT(*) FROM players WHERE name LIKE ? OR name_en LIKE ?',
+            [$like, $like]
+        );
+    }
+
+    public function adminPlayerSearch(int $competitionId, string $q, int $limit, int $offset): array
+    {
+        $like = '%' . $q . '%';
+        $args = [$competitionId];
+        $where = '';
+        if ($q !== '') {
+            $where = 'WHERE (p.name LIKE ? OR p.name_en LIKE ?)';
+            $args[] = $like;
+            $args[] = $like;
+        }
+        $limit = max(1, min(100, $limit));
+        $offset = max(0, $offset);
+        return $this->rows(
+            "SELECT p.id, p.name, p.name_en, p.birth_date, p.nationality, p.position,
+                    s.shirt_number, t.id AS team_id, t.name AS team_name, t.country_code
+             FROM players p
+             LEFT JOIN squads s ON s.player_id = p.id AND s.competition_id = ?
              LEFT JOIN teams t ON t.id = s.team_id
              $where
              ORDER BY p.name
@@ -370,17 +417,22 @@ class PlayerModel
      * 后台：届次名单
      * ------------------------------------------------------------------ */
 
-    public function squadAvailablePlayers(int $competitionId): array
+    public function squadAvailablePlayers(int $competitionId, string $q = '', int $limit = 200): array
     {
-        return $this->rows(
-            "SELECT p.id, p.name, p.position, p.nationality
-             FROM players p
-             WHERE NOT EXISTS (
-                 SELECT 1 FROM squads s WHERE s.player_id = p.id AND s.competition_id = ?
-             )
-             ORDER BY p.name",
-            [$competitionId]
-        );
+        $like = '%' . $q . '%';
+        $args = [$competitionId];
+        $sql = "SELECT p.id, p.name, p.position, p.nationality
+                FROM players p
+                WHERE NOT EXISTS (
+                    SELECT 1 FROM squads s WHERE s.player_id = p.id AND s.competition_id = ?
+                )";
+        if ($q !== '') {
+            $sql .= ' AND (p.name LIKE ? OR p.name_en LIKE ?)';
+            $args[] = $like;
+            $args[] = $like;
+        }
+        $sql .= ' ORDER BY p.name LIMIT ' . max(1, min(500, $limit));
+        return $this->rows($sql, $args);
     }
 
     public function squadAdd(int $competitionId, int $teamId, int $playerId, int $number): void

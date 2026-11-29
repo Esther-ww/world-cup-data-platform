@@ -107,6 +107,7 @@ INSERT INTO team_profiles VALUES(1,'世界杯数据平台项目组','从赛程�
 INSERT INTO team_members VALUES(1,1,'A','账号、收藏、团队主页与资料下载',1),(2,1,'B','赛程、比赛数据与积分榜',2),(3,1,'C','球队、球员与阵容',3);
 INSERT INTO assignments(member_id,title,file_key) VALUES(NULL,'需求文档','requirements'),(NULL,'用户手册','manual');
 INSERT INTO assignments(member_id,title,file_key) VALUES(1,'A：网页jQuery实验助手（实验一附件）','a_plugin');
+INSERT INTO assignments(member_id,title,file_key) VALUES(3,'C：数据库工程作业（图书管理系统）','c_assignment');
 INSERT INTO teams (id,name,name_en,country_code) VALUES (1,'巴西','Brazil','BRA');
 INSERT INTO teams (id,name,name_en,country_code) VALUES (2,'克罗地亚','Croatia','CRO');
 INSERT INTO teams (id,name,name_en,country_code) VALUES (3,'墨西哥','Mexico','MEX');

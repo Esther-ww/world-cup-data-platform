@@ -10,6 +10,7 @@
 <form method="get" class="filters compact-filters">
   <input type="hidden" name="p" value="admin">
   <input type="hidden" name="tab" value="lineup">
+  <input type="hidden" name="competition" value="<?= (int) $data['competition_id'] ?>">
   <label>比赛
     <select name="match" onchange="this.form.submit()">
       <?php foreach ($data['matches'] as $match): ?>

@@ -10,6 +10,7 @@
 <form method="get" class="filters compact-filters">
   <input type="hidden" name="p" value="admin">
   <input type="hidden" name="tab" value="squad">
+  <input type="hidden" name="competition" value="<?= (int) $data['competition_id'] ?>">
   <label>球队
     <select name="team" onchange="this.form.submit()">
       <?php foreach ($data['teams'] as $team): ?>
@@ -57,6 +58,16 @@
   <?php endif; ?>
 
   <h2>添加球员</h2>
+  <form method="get" class="filters compact-filters">
+    <input type="hidden" name="p" value="admin">
+    <input type="hidden" name="tab" value="squad">
+    <input type="hidden" name="competition" value="<?= (int) $data['competition_id'] ?>">
+    <input type="hidden" name="team" value="<?= (int) $data['team_id'] ?>">
+    <label>搜索待添加球员<input name="q" value="<?= c_h($data['q'] ?? '') ?>" placeholder="姓名或英文名" maxlength="50"></label>
+    <button type="submit">搜索</button>
+    <?php if (($data['q'] ?? '') !== ''): ?><a href="<?= c_h(c_url(['p' => 'admin', 'tab' => 'squad', 'team' => $data['team_id']])) ?>">清除</a><?php endif; ?>
+  </form>
+  <p class="muted">最多显示 200 名可选球员；球员较多时请输入姓名缩小范围。</p>
   <?php if (!$data['available']): ?>
     <p class="empty">没有可添加的球员：所有球员都已在本届名单中，或尚未创建球员。</p>
   <?php else: ?>

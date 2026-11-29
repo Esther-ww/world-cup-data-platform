@@ -54,9 +54,10 @@ python bin/upgrade_sqlite.py 旧版数据库绝对路径 新库绝对路径
 
 ```text
 python tests/history_smoke.py /绝对路径/php.exe
+python tests/c_acceptance.py /绝对路径/php.exe
 ```
 
-79项历史版自动检查通过，另通过MySQL8空库实际安装与旧SQLite升级验证。旧tests/b_smoke.py和c_smoke.py为2014样例测试，当前版本以history_smoke.py为准。
+79项历史版自动检查通过，另通过MySQL8空库实际安装与旧SQLite升级验证。`c_acceptance.py` 为成员C模块在本基线上的50项集成验收，覆盖跨届切换、2026未知位置、后台CRUD、阵容校验与CSV导入。旧tests/b_smoke.py和c_smoke.py为2014样例测试，数据库结构与本版不同，仅作历史材料保留；当前版本以history_smoke.py和c_acceptance.py为准。
 
 ## 页面
 

@@ -19,7 +19,7 @@ if ($data['q'] !== '') $query['q'] = $data['q'];
   <label>国籍<input name="nationality" required maxlength="60" value="<?= c_h($edit['nationality'] ?? '') ?>"></label>
   <label>位置
     <select name="position" required>
-      <?php foreach (['GK', 'DF', 'MF', 'FW'] as $code): ?>
+      <?php foreach (['GK', 'DF', 'MF', 'FW', 'UN'] as $code): ?>
         <option value="<?= $code ?>"<?= ($edit['position'] ?? '') === $code ? ' selected' : '' ?>><?= c_position_label($code) ?></option>
       <?php endforeach; ?>
     </select>
@@ -32,6 +32,7 @@ if ($data['q'] !== '') $query['q'] = $data['q'];
 <form method="get" class="filters compact-filters">
   <input type="hidden" name="p" value="admin">
   <input type="hidden" name="tab" value="player">
+  <input type="hidden" name="competition" value="<?= (int) $data['competition_id'] ?>">
   <label>姓名搜索<input name="q" value="<?= c_h($data['q']) ?>" maxlength="50"></label>
   <button type="submit">搜索</button>
   <?php if ($data['q'] !== ''): ?><a href="<?= c_h(c_url(['p' => 'admin', 'tab' => 'player'])) ?>">清除</a><?php endif; ?>
