@@ -1,0 +1,183 @@
+2026-11-30 最终集成回归记录
+基线：fcbb2a2；新增提交材料与A验B检查。
+环境：Windows / PHP 8.3.35 / SQLite。
+各脚本使用独立临时数据库与会话；未改动用户的演示库。
+本机受限环境的Python临时目录权限不兼容，history/C脚本通过兼容包装创建普通目录，原测试断言未改。临时数据留在被Git忽略的.test-runs中。
+MySQL本轮未重跑；原B验证记录另行保留。
+
+历史版回归：79项通过
+PASS 全新历史库初始化
+PASS 重复安装保护
+PASS 创建管理员
+PASS competitions 数据量
+PASS tournament_groups 数据量
+PASS matches 数据量
+PASS match_team_stats 数据量
+PASS match_events 数据量
+PASS standings 数据量
+PASS 外键无悬空
+PASS 赛事年份准确
+PASS 全赛程UTC来源已核实
+PASS 分组与比赛届次一致
+PASS 事件球员全部在本队本届名单
+PASS 换入球员全部在本队本届名单
+PASS 统计唯一性
+PASS 统计范围
+PASS 历史两分/三分规则
+PASS 1934与1938无小组
+PASS 第二阶段分组保留
+PASS 旧2014比赛ID保留
+PASS 2026完整104场
+PASS 2026官方来源排名非空
+PASS 未知号码保持NULL
+PASS 首页默认2026完整赛程
+PASS 全部届次1068场
+PASS 1930赛程筛选
+PASS 1934赛程筛选
+PASS 1938赛程筛选
+PASS 1950赛程筛选
+PASS 1954赛程筛选
+PASS 1958赛程筛选
+PASS 1962赛程筛选
+PASS 1966赛程筛选
+PASS 1970赛程筛选
+PASS 1974赛程筛选
+PASS 1978赛程筛选
+PASS 1982赛程筛选
+PASS 1986赛程筛选
+PASS 1990赛程筛选
+PASS 1994赛程筛选
+PASS 1998赛程筛选
+PASS 2002赛程筛选
+PASS 2006赛程筛选
+PASS 2010赛程筛选
+PASS 2014赛程筛选
+PASS 2018赛程筛选
+PASS 2022赛程筛选
+PASS 2026赛程筛选
+PASS 跨届分页
+PASS 无小组状态
+PASS 旧C阵容仍可读取
+PASS 2026阵容空状态
+PASS 2026未知资料明确标记
+PASS 1930球队名单按届次过滤
+PASS 加时与点球分开显示
+PASS 2026决赛已导入
+PASS 早期无统计空状态
+PASS 1998和2026统计可读
+PASS 非法筛选和404
+PASS 访客后台禁止
+PASS 六表后台跨届可读
+PASS 大数据量后台分页
+PASS 1930两分制可保存
+PASS 旧届错误三分制拒绝
+PASS 带加时赛果可保存
+PASS 小数控球率可保存
+PASS CSRF拒绝
+PASS 事件关联删除保护
+PASS A收藏跨届真实比赛
+PASS 普通用户不能写后台
+PASS 退出后权限回收
+PASS competitions CSV契约
+PASS tournament_groups CSV契约
+PASS matches CSV契约
+PASS match_team_stats CSV契约
+PASS match_events CSV契约
+PASS standings CSV契约
+PASS 历史库CSV错误整批回滚
+
+C集成验收：50项通过
+PASS 历史库初始化
+PASS 重复初始化拒绝覆盖
+PASS 创建管理员
+PASS 默认届次为 2014
+PASS 2014 球队卡片 32 支
+PASS 2026 球队卡片 48 支
+PASS 2026 球队列表不含未参赛球队
+PASS 2026 巴西名单 22 人
+PASS 2026 未知资料显示未收录
+PASS 2026 球员总数 1039
+PASS 2026 未知位置显示未收录
+PASS 按 UN 位置筛选
+PASS 未知生日球员详情
+PASS 球员不在该届名单的空状态
+PASS 旧 2014 阵容可读
+PASS 未公布阵容空状态
+PASS 非法届次返回 422
+PASS 404 与访客后台拒绝
+PASS 普通用户读公共页、拒绝后台
+PASS 管理员登录成功
+PASS 管理员进入 C 后台
+PASS 后台球员页保持届次 2026
+PASS 后台名单页保持届次 2026
+PASS 待添加球员下拉有上限
+PASS 待添加球员可搜索
+PASS 后台阵容页保持届次 2026
+PASS UN 球员编辑表单可选择未收录
+PASS UN 球员保存成功
+PASS UN 位置未被改写
+PASS 球队创建
+PASS 国家代码唯一与名单外键保护
+PASS 球队删除
+PASS 球员创建（含 UN 与空生日）
+PASS 新球员出现在后台列表
+PASS 有名单的球员禁止删除
+PASS 同队号码唯一、同届球员唯一
+PASS 名单页显示新球员
+PASS 移出名单
+PASS 阵容保存并前台生效
+PASS 少于 11 名首发拒绝
+PASS 非参赛球队阵容拒绝
+PASS 撤下阵容
+PASS 写操作 CSRF 保护
+PASS 导入 dry-run 成功
+PASS dry-run 不写入
+PASS 正式导入球队 8 行
+PASS 导入结果落库
+PASS 导入球员 184 行
+PASS 球员导入结果
+PASS 退出后后台权限回收
+
+A验B与提交材料：40项通过
+PASS 全新集成库安装
+PASS 新库包含全部提交材料
+PASS 发布材料成功：第1次
+PASS 发布材料成功：第2次
+PASS 重复发布不增加重复记录
+PASS 发布不重建比赛业务数据
+PASS 届次、UTC日期、阶段、球队组合筛选
+PASS 筛选计数一致
+PASS 无结果提示
+PASS 非法日期拒绝
+PASS 详情双方及比分一致
+PASS 比赛关联同场阵容
+PASS 详情事件关联同届球员
+PASS 2022决赛点球与比赛比分分开
+PASS 早期统计缺失提示
+PASS 无小组赛届次提示
+PASS 临时未开赛样例显示未开始
+PASS 收藏真实比赛且去重
+PASS 个人中心返回同一比赛详情
+PASS 不同用户收藏隔离
+PASS 取消收藏后刷新移除
+PASS 普通用户禁止B后台
+PASS 收藏CSRF校验
+PASS 退出后个人中心拒绝
+PASS 下载页面包含全部发布记录
+PASS 下载：需求文档
+PASS 下载：用户手册
+PASS 下载：A：网页jQuery实验助手（实验一附件）
+PASS 下载：C：数据库工程作业（图书管理系统）
+PASS 下载：设计文档
+PASS 下载：部署文档
+PASS 下载：B分工完成与验收
+PASS 下载：历届数据说明
+PASS 下载：实现文档（集成版）
+PASS 下载：团队展示PPT（集成版）
+PASS 下载：交叉验收记录：A验B
+PASS 下载：A：个人作业1（报告及插件）
+PASS 下载：A：个人作业2
+PASS 下载：A：个人作业3
+PASS 未知下载404
+
+补充检查：独立目录重建SQL通过，14条下载记录、1068场比赛及SQLite外键完整；MySQL安装SQL含全部六条新增材料。修复data/demo/schema.sql缺失C归档导致重建丢项的问题。复现：python tests/submission_rebuild.py。

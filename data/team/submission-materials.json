@@ -1,0 +1,8 @@
+[
+  {"file_key":"implementation","member_id":null,"title":"实现文档（集成版）"},
+  {"file_key":"presentation","member_id":null,"title":"团队展示PPT（集成版）"},
+  {"file_key":"a_review","member_id":null,"title":"交叉验收记录：A验B"},
+  {"file_key":"a_assignment_1","member_id":1,"title":"A：个人作业1（报告及插件）"},
+  {"file_key":"a_assignment_2","member_id":1,"title":"A：个人作业2"},
+  {"file_key":"a_assignment_3","member_id":1,"title":"A：个人作业3"}
+]

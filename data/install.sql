@@ -35653,3 +35653,11 @@ INSERT INTO standings (id,group_id,team_id,rank_position,played,won,drawn,lost,g
 INSERT INTO standings (id,group_id,team_id,rank_position,played,won,drawn,lost,goals_for,goals_against,points,source_url) VALUES (538,236,33,3,3,1,1,1,2,2,4,'https://www.espn.com/soccer/table/_/league/fifa.world/season/2026');
 INSERT INTO assignments(member_id,title,file_key) VALUES(NULL,'设计文档','design'),(NULL,'部署文档','deployment'),(2,'B分工完成与验收','b_report');
 INSERT INTO assignments(member_id,title,file_key) VALUES(NULL,'历届数据说明','history');
+
+-- 2026-11-30 提交材料，兼容SQLite/MySQL，保留已有记录编号。
+INSERT INTO assignments(member_id,title,file_key) SELECT NULL,'实现文档（集成版）','implementation' WHERE NOT EXISTS (SELECT 1 FROM assignments WHERE file_key='implementation');
+INSERT INTO assignments(member_id,title,file_key) SELECT NULL,'团队展示PPT（集成版）','presentation' WHERE NOT EXISTS (SELECT 1 FROM assignments WHERE file_key='presentation');
+INSERT INTO assignments(member_id,title,file_key) SELECT NULL,'交叉验收记录：A验B','a_review' WHERE NOT EXISTS (SELECT 1 FROM assignments WHERE file_key='a_review');
+INSERT INTO assignments(member_id,title,file_key) SELECT 1,'A：个人作业1（报告及插件）','a_assignment_1' WHERE NOT EXISTS (SELECT 1 FROM assignments WHERE file_key='a_assignment_1');
+INSERT INTO assignments(member_id,title,file_key) SELECT 1,'A：个人作业2','a_assignment_2' WHERE NOT EXISTS (SELECT 1 FROM assignments WHERE file_key='a_assignment_2');
+INSERT INTO assignments(member_id,title,file_key) SELECT 1,'A：个人作业3','a_assignment_3' WHERE NOT EXISTS (SELECT 1 FROM assignments WHERE file_key='a_assignment_3');

@@ -176,6 +176,9 @@ for kind in ['lineups','lineup_players']:
 for t,rows in [('match_team_stats',stats),('match_events',events),('standings',standings)]:seed.extend(sql(t,row) for row in rows);alltables[t]=rows
 seed.append("INSERT INTO assignments(member_id,title,file_key) VALUES(NULL,'设计文档','design'),(NULL,'部署文档','deployment'),(2,'B分工完成与验收','b_report');")
 seed.append("INSERT INTO assignments(member_id,title,file_key) VALUES(NULL,'历届数据说明','history');")
+# Keep the download catalog when rebuilding SQL from the bundled source snapshots.
+for item in json.loads((r/'data/team/submission-materials.json').read_text(encoding='utf-8')):
+ seed.append(sql('assignments',item))
 out('data/history/seed.sql','\n'.join(seed)+'\n')
 for t,rows in alltables.items():
  if t not in ['teams','competitions','tournament_groups','matches','match_team_stats','match_events','standings']:continue

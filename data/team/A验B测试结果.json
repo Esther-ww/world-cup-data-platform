@@ -1,0 +1,209 @@
+{
+  "date": "2026-11-30",
+  "integration_baseline": "fcbb2a2",
+  "php": "8.3.35",
+  "database": "SQLite",
+  "passed": 40,
+  "checks": [
+    {
+      "name": "全新集成库安装",
+      "result": "PASS",
+      "details": "OK：历届世界杯历史库已安装，覆盖统计见data/history/coverage.json。"
+    },
+    {
+      "name": "新库包含全部提交材料",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "发布材料成功：第1次",
+      "result": "PASS",
+      "details": "OK：提交材料已发布。"
+    },
+    {
+      "name": "发布材料成功：第2次",
+      "result": "PASS",
+      "details": "OK：提交材料已发布。"
+    },
+    {
+      "name": "重复发布不增加重复记录",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "发布不重建比赛业务数据",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "届次、UTC日期、阶段、球队组合筛选",
+      "result": "PASS",
+      "details": "?p=matches&competition=1&date=2014-06-12&stage=group+stage&team=1"
+    },
+    {
+      "name": "筛选计数一致",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "无结果提示",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "非法日期拒绝",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "详情双方及比分一致",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "比赛关联同场阵容",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "详情事件关联同届球员",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "2022决赛点球与比赛比分分开",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "早期统计缺失提示",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "无小组赛届次提示",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "临时未开赛样例显示未开始",
+      "result": "PASS",
+      "details": "临时测试数据，不计入历史来源数据"
+    },
+    {
+      "name": "收藏真实比赛且去重",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "个人中心返回同一比赛详情",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "不同用户收藏隔离",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "取消收藏后刷新移除",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "普通用户禁止B后台",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "收藏CSRF校验",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "退出后个人中心拒绝",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "下载页面包含全部发布记录",
+      "result": "PASS",
+      "details": ""
+    },
+    {
+      "name": "下载：需求文档",
+      "result": "PASS",
+      "details": "key=requirements bytes=5079 sha256=568c5228acecc76ca4f6f3bb4df571c0689da1a801a616f45bc541d81241c2b7"
+    },
+    {
+      "name": "下载：用户手册",
+      "result": "PASS",
+      "details": "key=manual bytes=5761 sha256=b2f5e61d56643bd6190f7bd1d72119c0441e6642863ef731c14e2e116d5a07ec"
+    },
+    {
+      "name": "下载：A：网页jQuery实验助手（实验一附件）",
+      "result": "PASS",
+      "details": "key=a_plugin bytes=33585 sha256=407ae98fba39f95cb2066b1d9e1b1d371e41b9ecfa572533528c97c79d49c679"
+    },
+    {
+      "name": "下载：C：数据库工程作业（图书管理系统）",
+      "result": "PASS",
+      "details": "key=c_assignment bytes=1475677 sha256=69937be9434a43f31b71f8d423a8102a7d1a60633ca3fbf5601f84897ae859ab"
+    },
+    {
+      "name": "下载：设计文档",
+      "result": "PASS",
+      "details": "key=design bytes=18156 sha256=1cd8200be0f652ea7286a057db86133235ff423d539be01edb38b0ff7426eb8a"
+    },
+    {
+      "name": "下载：部署文档",
+      "result": "PASS",
+      "details": "key=deployment bytes=5214 sha256=e78fa4dd045c6f135c3201657a63fb9dd1deb1f54c81d2372618532897aec30c"
+    },
+    {
+      "name": "下载：B分工完成与验收",
+      "result": "PASS",
+      "details": "key=b_report bytes=2736 sha256=4f379cb94827987ea4d5f319e4fb8b3a4251ab30b89e123904cccebdda92f7f0"
+    },
+    {
+      "name": "下载：历届数据说明",
+      "result": "PASS",
+      "details": "key=history bytes=6304 sha256=dc4b7ecb0ad9c972b00bf7d69fa0672044f733a6bb380288c75ea706531777f5"
+    },
+    {
+      "name": "下载：实现文档（集成版）",
+      "result": "PASS",
+      "details": "key=implementation bytes=8107 sha256=c2496c9c58e341823dcdaeb981c499105bf90d044448d8de342702be7a0d5d74"
+    },
+    {
+      "name": "下载：团队展示PPT（集成版）",
+      "result": "PASS",
+      "details": "key=presentation bytes=233134 sha256=077d8291e7c25e2afb4a9e6f016cdb4507caadb48059919576a52941fc74a44a"
+    },
+    {
+      "name": "下载：交叉验收记录：A验B",
+      "result": "PASS",
+      "details": "key=a_review bytes=3299 sha256=d1e48cff3f922ddb3faa810e7982790b095a899b4c9abe4b9c046f9f0ab1c0f9"
+    },
+    {
+      "name": "下载：A：个人作业1（报告及插件）",
+      "result": "PASS",
+      "details": "key=a_assignment_1 bytes=3583421 sha256=9f0fb6c986e1cf695ddc15a5c2d9b55a9575dbc79de987533473140f2515bb5d"
+    },
+    {
+      "name": "下载：A：个人作业2",
+      "result": "PASS",
+      "details": "key=a_assignment_2 bytes=3230148 sha256=fc1ab5b4dda4257a1253bfc58856df0fb4efe4d689588493a11941de9c20ae89"
+    },
+    {
+      "name": "下载：A：个人作业3",
+      "result": "PASS",
+      "details": "key=a_assignment_3 bytes=1331825 sha256=f33ba8b7d8f89d8970a8b9ae4263fffa6f08afc02d0499b6636bbe44825e732c"
+    },
+    {
+      "name": "未知下载404",
+      "result": "PASS",
+      "details": ""
+    }
+  ]
+}

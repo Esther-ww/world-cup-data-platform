@@ -2,7 +2,7 @@
 
 ## 首次运行
 
-要求PHP8.2+，开启pdo_sqlite、sqlite3、pdo_mysql、mbstring。无Composer/Node/CDN运行依赖。
+要求PHP8.2+。SQLite演示开启pdo_sqlite、sqlite3、mbstring；MySQL另需pdo_mysql。无Composer/Node/CDN运行依赖。
 
 ```powershell
 php bin/setup.php demo
@@ -55,9 +55,10 @@ python bin/upgrade_sqlite.py 旧版数据库绝对路径 新库绝对路径
 ```text
 python tests/history_smoke.py /绝对路径/php.exe
 python tests/c_acceptance.py /绝对路径/php.exe
+python tests/a_acceptance.py /绝对路径/php.exe
 ```
 
-79项历史版自动检查通过，另通过MySQL8空库实际安装与旧SQLite升级验证。`c_acceptance.py` 为成员C模块在本基线上的50项集成验收，覆盖跨届切换、2026未知位置、后台CRUD、阵容校验与CSV导入。旧tests/b_smoke.py和c_smoke.py为2014样例测试，数据库结构与本版不同，仅作历史材料保留；当前版本以history_smoke.py和c_acceptance.py为准。
+2026-11-30在PHP8.3.35/SQLite复测：历史版79项、C集成50项通过。A验B另外检查四条件筛选、比赛详情/阵容关联、收藏去重和隔离、权限、材料发布及下载字节一致性，结果见data/team/A验B测试结果.json。MySQL本轮未重测，B原MySQL8安装和升级证据另行保留。旧tests/b_smoke.py和c_smoke.py为2014样例测试，仅作历史材料；当前版本使用上面三份脚本。
 
 ## 页面
 
@@ -65,7 +66,19 @@ python tests/c_acceptance.py /绝对路径/php.exe
 
 ## 文档及许可
 
-data/team/设计文档.pdf、部署文档.pdf、B分工完成与验收.pdf为本版文档；data/history/历届数据说明.html记录字段口径和缺口。A/C旧文档和原展示PPT作为团队既有材料保留，最终提交前需统一更新。来源数据按data/history/LICENSE-DATA.txt保留署名与许可。真实Git互审合并、成员信息和最终提交仍由团队完成。
+当前六类团队材料：data/team/需求文档.md、设计文档.pdf、实现文档.md、用户手册.md、部署文档.pdf、世界杯数据平台_团队展示.pptx。原C独立说明和PPT保留作历史参考；最终使用集成版实现文档及团队展示稿。data/history/历届数据说明.html记录口径和缺口，来源数据按LICENSE-DATA.txt保留署名与许可。
+
+## 2026-11-30提交整理
+
+A的三份最终个人作业ZIP原样保存在data/personal/2412000，第一份包含报告与插件；完整性及页数见data/team/A个人材料清单.json。网页下载入口为 `?p=downloads`。B个人归档尚未提供；C现有归档保留，其个人作业完整性待确认。
+
+全新安装自动建立14条资料记录。已经安装的库只更新文档/作业目录时，在配置同一DB_DSN的终端运行：
+
+```text
+php bin/publish_submission.php
+```
+
+脚本先检查文件齐全，在事务中按file_key更新或插入，可重复运行，不重装账号或收藏。新增材料先更新src/files.php及data/team/submission-materials.json，重建SQL会保留清单。团队姓名、队名、组长和正式提交命名等用户确认后补入，详见data/team/提交前检查.txt。
 
 ## 中文队名更新
 

@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-30",
+  "source": "用户提供的桌面最终个人作业目录",
+  "modified": false,
+  "packages": [
+    {
+      "file": "作业1（2412000文玥）.zip",
+      "bytes": 3583421,
+      "sha256": "9f0fb6c986e1cf695ddc15a5c2d9b55a9575dbc79de987533473140f2515bb5d",
+      "matches_desktop_original": true,
+      "zip_integrity": "PASS",
+      "reports": [
+        {
+          "file": "作业1（2412000文玥）/作业1_2412000_文玥.pdf",
+          "pages": 14
+        }
+      ],
+      "entries": [
+        "作业1（2412000文玥）/",
+        "作业1（2412000文玥）/作业1_2412000_文玥.pdf",
+        "作业1（2412000文玥）/插件code.zip"
+      ]
+    },
+    {
+      "file": "作业2（2412000_文玥）.zip",
+      "bytes": 3230148,
+      "sha256": "fc1ab5b4dda4257a1253bfc58856df0fb4efe4d689588493a11941de9c20ae89",
+      "matches_desktop_original": true,
+      "zip_integrity": "PASS",
+      "reports": [
+        {
+          "file": "作业2（2412000_文玥）/作业2（2412000_文玥）.pdf",
+          "pages": 15
+        }
+      ],
+      "entries": [
+        "作业2（2412000_文玥）/",
+        "作业2（2412000_文玥）/作业2（2412000_文玥）.pdf"
+      ]
+    },
+    {
+      "file": "作业3（2412000文玥）.zip",
+      "bytes": 1331825,
+      "sha256": "f33ba8b7d8f89d8970a8b9ae4263fffa6f08afc02d0499b6636bbe44825e732c",
+      "matches_desktop_original": true,
+      "zip_integrity": "PASS",
+      "reports": [
+        {
+          "file": "作业3（2412000文玥）/作业3（2412000文玥）.pdf",
+          "pages": 15
+        }
+      ],
+      "entries": [
+        "作业3（2412000文玥）/",
+        "作业3（2412000文玥）/作业3（2412000文玥）.pdf"
+      ]
+    }
+  ]
+}
